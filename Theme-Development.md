@@ -1,0 +1,1 @@
+For a complete overview of any option available in themes, see [dw.theme.js](https://github.com/datawrapper/datawrapper/blob/v1.2/www/static/js/src/dw.theme.js). Every theme inherits the properties defined there.
