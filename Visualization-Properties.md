@@ -4,7 +4,7 @@ This page documents everything that can be configured in the ``meta.json`` descr
 The name of the visualization as displayed in Datawrapper UI. Datawrapper expects a dictionary in the format ``{ "language": "title" }``. Hint: if this property is missing, Datawrapper won't display the visualization in the UI, so renaming the property to, say, "_title" is an easy way to temporarily disable a visualiztion.
 
 Example:
-```json
+```js
 "title": {
     "en": "Bar Chart",
     "de": "Balken (horizontal)",
@@ -16,6 +16,6 @@ Example:
 The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version.
 
 Example:
-```json
+```js
 "version": "1.2.2"
 ```
