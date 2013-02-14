@@ -10,7 +10,7 @@ Example:
     "de": "Balken (horizontal)",
     "fr": "Diagramme à bandes horizontales"
 }
-``
+```
 
 ### version
 The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version.
