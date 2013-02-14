@@ -62,13 +62,66 @@ Example:
 
 Here you can define additional options provided by the visualization. Everything defined here will be displayed in the visualization specific options. The first level is a key-value store, where the keys define the ID of each option an the values describe them.
 
+
+
 ### type: checkbox
+Adds a simple yes/no choice in form of a checkbox.
+
 ```js
 "my-option": {
     "type": "checkbox",
     "default": true,
     "label": {
         "de": "...", "en": "...", "fr": "...", ...
-    },
+    }
 }
 ```
+
+### type: radio
+Adds a simple yes/no choice in form of a checkbox.
+
+```js
+"legend-position": {
+    "type": "radio",
+    "label": {
+        "en": "Legend position", "fr": "...", "de": "..."
+    },
+    "options": [{
+        "value": "right",
+        "label": {
+            "en": "right",
+            "de": "rechts",
+            "fr": "à droite"
+        }
+    },{
+        "value": "top",
+        "label": {
+            "en": "top",
+            "de": "oben",
+            "fr": "en haut"
+        }
+    },{
+        "value": "inside",
+        "label": {
+            "en": "inside",
+            "de": "innen",
+            "fr": "dedans"
+        }
+    }],
+}
+```
+
+### type: text
+Allows the user to enter a string which can be shown in the visualization.
+
+```js
+"my-option": {
+    "type": "text",
+    "label": {
+        "de": "...", "en": "...", "fr": "...", ...
+    }
+}
+```
+
+### type: text
+Allows the user to enter a string which can be shown in the visualization.
