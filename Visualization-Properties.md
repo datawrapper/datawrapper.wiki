@@ -45,3 +45,15 @@ Example:
 ```js
 "dimensions": 2
 ```
+
+## libraries
+
+If the visualization needs additional JavaScript libraries, they need to be named here. The base path for all the libraries is ``/www/static/vendor/``, so if you include "d3js/d3.min.js" Datawrapper will try to load ``/www/static/vendor/d3js/d3.min.js``.
+
+Example:
+```js
+"libraries": [
+    "d3js/d3.light.js",
+    "raphaeljs/raphael-2.1.0.min.js"
+]
+```
