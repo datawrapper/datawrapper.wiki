@@ -13,9 +13,11 @@ Example:
 ```
 
 ## version
-The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version.
+The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version. The way it works is this: every time a chart is being published (e.g. sent to Amazon S3), the JS code of the involved visualization is packed and stored on S3 under a file name like ``lib/donut-chart-1.2.beta.min.js``. 
 
 Example:
 ```js
 "version": "1.2.2"
 ```
+
+## extends
