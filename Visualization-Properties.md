@@ -57,3 +57,20 @@ Example:
     "raphaeljs/raphael-2.1.0.min.js"
 ]
 ```
+
+## options
+
+Here you can define additional options provided by the visualization. Everything defined here will be displayed in the visualization specific options. The first level is a key-value store, where the keys define the ID of each option an the values describe them.
+
+Here's the basic structure of each option:
+
+```js
+"the-id": {
+    "type": "...",
+    "label": {
+        "de": "...",
+        "en": "..."
+    }
+}
+```
+
