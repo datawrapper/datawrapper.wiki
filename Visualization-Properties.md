@@ -29,3 +29,19 @@ Example:
 ```js
 "extends": "pie-chart"
 ```
+
+## order
+This is used to sort the visualizations in the Datawrapper UI.
+
+Example:
+```js
+"order": 100
+```
+
+## dimensions
+Describes how many data dimensions the visualization is able to show. Can be set to 1 or 2 at the moment, as Datawrapper doesn't support more than two-dimensional datasets. If set to 1, Datawrapper displays a select element for picking the row that is going to be displayed.
+
+Example:
+```js
+"dimensions": 2
+```
