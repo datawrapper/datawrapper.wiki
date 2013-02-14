@@ -123,5 +123,17 @@ Allows the user to enter a string which can be shown in the visualization.
 }
 ```
 
-### type: text
-Allows the user to enter a string which can be shown in the visualization.
+### Conditional options
+Sometimes you need options only to be displayed under certain conditions. For instance, you don't need the text field for displaying a custom value if the checkbox "show custom value" is set to false. You can define such dependencies using the **depends-on** property of each option.
+
+```js
+"show-custom-value": {
+    "type": "checkbox"
+},
+"custom-value": {
+    "type": "text",
+    "depends-on": {
+        "show-custom-value": true
+    }
+}
+```
