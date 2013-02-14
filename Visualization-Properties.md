@@ -62,15 +62,13 @@ Example:
 
 Here you can define additional options provided by the visualization. Everything defined here will be displayed in the visualization specific options. The first level is a key-value store, where the keys define the ID of each option an the values describe them.
 
-Here's the basic structure of each option:
-
+### type: checkbox
 ```js
-"the-id": {
-    "type": "...",
+"my-option": {
+    "type": "checkbox",
+    "default": true,
     "label": {
-        "de": "...",
-        "en": "..."
-    }
+        "de": "...", "en": "...", "fr": "...", ...
+    },
 }
 ```
-
