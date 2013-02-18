@@ -13,7 +13,7 @@ Example:
 ```
 
 ## version
-The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version. The way it works is this: every time a chart is being published (e.g. sent to Amazon S3), the JS code of the involved visualization is packed and stored on S3 under a file name like ``lib/donut-chart-1.2.beta.min.js``. Once a new version of a vis is published, it will never be overwritten. This ensures that every chart created with a specific version of a chart is still running as expected, and we don't need to worry about backward-compatibility.
+The version of the visualization. It is very important to increment the version number every time the visualization code changes, because otherwise new charts are going to run on the previous version. The way it works is this: every time a chart is being published (e.g. sent to Amazon S3), the JS code of the involved visualization is packed and stored on S3 under a file name like ``lib/donut-chart-1.2.beta.min.js``. Once a new version of a vis is published, it will be [never overwritten](https://github.com/datawrapper/datawrapper/blob/master/lib/api/charts.php#L299). This ensures that every chart created with a specific version of a chart is still running as expected, and we don't need to worry about backward-compatibility.
 
 Example:
 ```js
