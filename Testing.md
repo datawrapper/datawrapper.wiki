@@ -31,6 +31,24 @@ This test simulates an entire user life-cycle, from browsing around as guest, si
 ❯ casperjs session.test.coffee 
 ```
 
+The result is a long list of actions. Ideally, every test should pass:
+
+```
+testing on http://datawrapper
+PASS Website has correct title
+PASS modal window has opened
+PASS form input for registration exists
+PASS account testuser-82358@localhost created
+PASS logged in after sign up
+PASS logged out
+PASS login form exists
+PASS logged in
+PASS moved to settings page
+PASS success message after profile change
+PASS name correctly set
+...
+```
+
 ## Testing charts in different browsers
 
 At first you need to create a few test charts using ``create-test-charts.php``. The script will add a new user "test" who owns the charts for easier removal.
@@ -43,3 +61,11 @@ http://datawrapper.local/admin/charts/12
 ```
 
 Then you have several options. One is to login as "test" and check the charts yourself. The other is to use [Selenium Grid](http://selenium-grid.seleniumhq.org/) to run the tests automatically against multiple browsers and operating systems.
+
+```bash
+❯ cd test/
+❯ python charts.test.api
+now testing on firefox
+now testing on chrome
+now testing on xp-internet-explorer
+```
