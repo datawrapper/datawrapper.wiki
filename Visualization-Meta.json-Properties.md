@@ -137,3 +137,13 @@ Sometimes you need options only to be displayed under certain conditions. For in
     }
 }
 ```
+
+## locale
+
+Some visualizations need to display localizable text, such as "other" in pie charts or "stack percentages" in stacked column charts. These are not defined in core locale but in each visualizations meta.json. If a visualization extends another visualization it will inherit its locale, so the donut chart doesn't need to define "other", too.
+
+```json
+"locale": {
+    "other": { "de": "andere", "fr": "autre" }
+}
+```
