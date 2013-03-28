@@ -147,3 +147,11 @@ Some visualizations need to display localizable text, such as "other" in pie cha
     "other": { "de": "andere", "fr": "autre" }
 }
 ```
+
+## color-by
+
+By default the custom color selector in Datawrapper will allow users to define custom colors for each data series. Some visualizations, however, need different color strategies. In grouped column charts, color is needed to differentiate between the groups, for instance. Currently supported modes are "series", "row", and "hierarchy".
+
+```json
+"color-by": "row"
+```
