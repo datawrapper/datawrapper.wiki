@@ -20,6 +20,14 @@ Example:
 "version": "1.2.2"
 ```
 
+## requires
+
+If a visualization needs a certain minimum version of Datawrapper in order to work properly, you should specify this using the *requires* property.
+
+```js
+"requires": "1.2.7"
+```
+
 ## extends
 Most visualization types on Datawrapper share common functionality, and **extends** is how you define which is the "parent" visualization type. This information is used by Datawrapper to load JS and CSS files of the parent visualization before loading the actual visualization. This is very useful if you want to provide visualizations as separate type although they are literally running on the same code. A good example for this is the [donut chart](https://github.com/datawrapper/datawrapper/tree/master/www/static/visualizations/donut-chart) which is essentially a [pie chart](https://github.com/datawrapper/datawrapper/tree/master/www/static/visualizations/donut-chart) with an inner radius > 0.
 
