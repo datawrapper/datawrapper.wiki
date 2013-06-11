@@ -26,3 +26,15 @@ DatawrapperHooks::execute(
 );
 ```
 
+## Adding visualizations
+
+### DatawrapperVisualization::register( *plugin*, *vis_meta* )
+
+Allows plugins to register new visualizations. With the first argument the plugin should pass a reference to itself, the second argument is the array that used to be stored in the visualizations meta.json.
+
+```php
+DatawrapperVisualization::register($this, array(
+   "id" => "pie-chart",
+   "extends" => "raphael-chart"
+));
+```
