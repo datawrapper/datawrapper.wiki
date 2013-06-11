@@ -1,4 +1,6 @@
-## Hooks-API
+You can extend Datawrapper by creating a new plugin. Our plugin architecture was heavily inspired by the way Wordpress plugins work.
+
+### Hooks-API
 #### DatawrapperHooks::register( *hook_name*, *hook_function* )
 Called by the plugins who want the *hook_function* to be executed by the core on certain occasions.
 
@@ -26,7 +28,7 @@ DatawrapperHooks::execute(
 );
 ```
 
-## Adding visualizations
+### Adding visualizations
 
 #### DatawrapperVisualization::register( *plugin*, *vis_meta* )
 
