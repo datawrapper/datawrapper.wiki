@@ -7,7 +7,7 @@ This document outlines a few generic rules how the Datawrapper code should look 
 * No ending PHP tag ?> 
 * Indentation using four spaces
 
-PLAIN WRONG:
+**PLAIN WRONG:**
 ```php
 <?php
 class DatawrapperPlugin_Foo extends DatawrapperPlugin
@@ -20,7 +20,7 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin
 ?>
 ```
 
-STILL WRONG:
+**STILL WRONG:**
 ```php
 <?php
 class DatawrapperPlugin_Foo extends DatawrapperPlugin {
@@ -31,7 +31,7 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin {
 ?>
 ```
 
-GETTING BETTER:
+**GETTING BETTER:**
 ```php
 <?php
 
@@ -44,7 +44,7 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin {
 }
 ```
 
-YOU GOT IT:
+**YOU GOT IT:**
 ```php
 <?php
 
