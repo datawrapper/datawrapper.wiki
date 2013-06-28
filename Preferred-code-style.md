@@ -3,7 +3,7 @@ This document outlines a few generic rules how the Datawrapper code should look 
 ## PHP
 
 * [BSD KNF style indentation](http://en.wikipedia.org/wiki/Indent_style#BSD_KNF_style)!
-* One blank line before new class functions
+* One blank line before new functions
 * No ending PHP tag ?> 
 * Indentation using four spaces
 
