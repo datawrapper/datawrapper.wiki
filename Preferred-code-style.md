@@ -10,9 +10,9 @@ WRONG:
 ```php
 <?php
 class DatawrapperPlugin_Foo extends DatawrapperPlugin {
-    public function init() {
-        DatawrapperTheme::register($this, $this->getMeta());
-    }
+  public function init() {
+    DatawrapperTheme::register($this, $this->getMeta());
+  }
 }
 ?>
 ```
