@@ -1,6 +1,6 @@
 This guide describes how you migrate your themes to the new plugin architecture as released with Datawrapper 1.4.
 
-( **tl;dr**: just follow this [diff](https://github.com/pudo/datawrapper-spon-theme/pull/1/files))
+/ **tl;dr**: just follow this [diff](https://github.com/pudo/datawrapper-spon-theme/pull/1/files)
 
 The first thing to notice is that a plugin can register multiple themes. Often we have the situation that a newsroom needs different layouts for different sections of their website.
 
