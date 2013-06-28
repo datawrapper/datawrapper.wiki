@@ -31,6 +31,8 @@ On Datawrapper every plugin that needs to hook into the core to provide some new
 The class name need to start with *DatawrapperPlugin_* to avoid name collisions, and it should extend from *DatawrapperPlugin*. After the underscore we expect the camelcased plugin ID. In our previous example, the plugin id *"theme-acme"* relates to the class *"DatawrapperPlugin_ThemeAcme"*.
 
 ```php
+<?php
+
 class DatawrapperPlugin_ThemeAcme extends DatawrapperPlugin {
 
     // the core will call the init() function during start
@@ -47,6 +49,8 @@ class DatawrapperPlugin_ThemeAcme extends DatawrapperPlugin {
 If you want to register multiple themes just add more DatawrapperTheme::register() calls:
 
 ```php
+<?php
+
 class DatawrapperPlugin_ThemeAcme extends DatawrapperPlugin {
 
     // the core will call the init() function during start
