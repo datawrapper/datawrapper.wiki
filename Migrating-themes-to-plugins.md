@@ -63,8 +63,25 @@ class DatawrapperPlugin_ThemeAcme extends DatawrapperPlugin {
         // let's register another theme
         DatawrapperTheme::register($this, array(
             'id' => 'acme-dark',
-            'assets' => array('mylogo.png')
+            'assets' => array('mylogo.png'),
+            'extends' => 'acme'  // sub-themes should extend from the main theme
         ));
     }
 }
 ```
+
+### Wrapping it up
+
+So after all, the directory structure for your theme plugin would look like this:
+ 
+    theme-acme/
+        package.json  
+        plugin.php  
+        static/  
+            acme.js
+            acme.css
+            acme-dark.js
+            acme-dark.css
+            mylogo.png
+        templates/
+            acme.twig
