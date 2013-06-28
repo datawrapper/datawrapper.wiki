@@ -29,3 +29,19 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin {
 
 }
 ```
+
+EVEN BETTER:
+```php
+<?php
+
+/*
+ * This plugin registers a new theme for XYZ.
+ */
+class DatawrapperPlugin_Foo extends DatawrapperPlugin {
+
+    public function init() {
+        DatawrapperTheme::register($this, $this->getMeta());
+    }
+
+}
+```
