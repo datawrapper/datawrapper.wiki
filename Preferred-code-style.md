@@ -2,11 +2,25 @@ This document outlines a few generic rules how the Datawrapper code should look 
 
 ## PHP
 
+* [BSD KNF style indentation](http://en.wikipedia.org/wiki/Indent_style#BSD_KNF_style)!
 * One blank line before new class functions
 * No ending PHP tag ?> 
 * Indentation using four spaces
 
-WRONG:
+PLAIN WRONG:
+```php
+<?php
+class DatawrapperPlugin_Foo extends DatawrapperPlugin
+{
+  public function init()
+  {
+    DatawrapperTheme::register($this, $this->getMeta());
+  }
+}
+?>
+```
+
+STILL WRONG:
 ```php
 <?php
 class DatawrapperPlugin_Foo extends DatawrapperPlugin {
@@ -17,7 +31,7 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin {
 ?>
 ```
 
-RIGHT:
+GETTING BETTER:
 ```php
 <?php
 
@@ -30,7 +44,7 @@ class DatawrapperPlugin_Foo extends DatawrapperPlugin {
 }
 ```
 
-EVEN BETTER:
+YOU GOT IT:
 ```php
 <?php
 
