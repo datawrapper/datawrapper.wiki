@@ -8,7 +8,7 @@ For this example we assume that you're working at a company called ACME, so you'
 
 Before | After | Notes
 -------|-------|-------
-theme.js | /static/acme.js | The 'main theme JS' becomes just one of many possible themes included in the plugin, so it needed to be renamed with the theme id.
+theme.js | /static/acme.js | The 'theme JS' becomes just one of many possible theme JavaScript files included in the plugin, so it needed to be renamed with the theme id.
 theme.css | /static/acme.css | Same for theme styles
 acme.twig | /templates/acme.twig | The theme template goes into /templates, then it will be copied to /templates/plugins/ during install
 mylogo.png | /static/mylogo.png | Any static file goes into /static, otherwise they won't be accessible via HTTP
