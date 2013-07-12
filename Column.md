@@ -27,3 +27,18 @@ Applies a function over all parsed values. This invokes a simple for loop over a
 <a name="column_type" href="Column#wiki-column_type">#</a> column.<b>type</b>(<i>asObject</i>)
 
 Returns the type of the column. If called without an argument this returns the type as string, which would be either *text*, *number* or *date*. Sometimes you need more details about the type (such as the parsed date format), so you can access the [column type](Column Types) object via ``column.type(true)``.
+
+<a name="column_raw" href="Column#wiki-column_raw">#</a> column.<b>raw</b>()
+
+Returns an array of the raw, unparsed values stored in the column.
+
+<a name="column_range" href="Column#wiki-column_range">#</a> column.<b>range</b>()
+
+Returns an array with the minimum and maximum of all values in the column. Only works for column types that are convertable to numbers (which is true if they implement the toNum() function).
+
+<a name="column_total" href="Column#wiki-column_total">#</a> column.<b>total</b>()
+
+Returns the sum of all values in the column. Only works for column types that are convertable to numbers (which is true if they implement the toNum() function).
+
+
+
