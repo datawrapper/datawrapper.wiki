@@ -42,4 +42,11 @@ Returns the sum of all values in the column. Only works for column types that ar
 
 ## Column Types
 
-df
+Datawrapper 2.0 supports three basic column types: text, numbers and dates.
+
+In text columns, column.val() always returns a string with the raw value.
+
+### Number columns
+
+In **number columns**, the values are tried to be parsed as numbers. Different local number formats such as ``1,234.56`` or ``1 234,56`` are tested against a random sample of the column data. The format with the highest number of matches is used to parse the raw values as numbers.
+
