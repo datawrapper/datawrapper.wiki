@@ -18,7 +18,7 @@ Returns the number of rows in the column.
 
 <a name="column_val" href="Column#wiki-column_val">#</a> column.<b>val</b>(<i>index</i>)
 
-Returns the parsed value in row *index*. The value will be parsed by the [column type](#column-types) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
+Returns the parsed value in row *index*. The value will be parsed by the [column type](Column#column-types) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
 
 <a name="column_each" href="Column#wiki-column_each">#</a> column.<b>each</b>(<i>func</i>)
 
