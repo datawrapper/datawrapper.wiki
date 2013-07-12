@@ -20,7 +20,7 @@ Returns the number of rows in the column.
 
 Returns the parsed value in row *index*. The value will be parsed by the [column type](ColumnType) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
 
-<a name="column_each" href="Column#wiki-column_val">#</a> column.<b>each</b>(<i>func</i>)
+<a name="column_each" href="Column#wiki-column_each">#</a> column.<b>each</b>(<i>func</i>)
 
 Applies a function over all parsed values. This invokes a simple for loop over all rows and calls *func* with the arguments *value* and *index*.
 
