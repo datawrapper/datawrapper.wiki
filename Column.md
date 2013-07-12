@@ -18,9 +18,12 @@ Returns the number of rows in the column.
 
 <a name="column_val" href="Column#wiki-column_val">#</a> column.<b>val</b>(<i>index</i>)
 
-Returns the parsed value in row *index*. The value will be parsed by the [column type](ColumnType) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
+Returns the parsed value in row *index*. The value will be parsed by the [column type](Column Types) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
 
 <a name="column_each" href="Column#wiki-column_each">#</a> column.<b>each</b>(<i>func</i>)
 
 Applies a function over all parsed values. This invokes a simple for loop over all rows and calls *func* with the arguments *value* and *index*.
 
+<a name="column_type" href="Column#wiki-column_type">#</a> column.<b>type</b>(<i>asObject</i>)
+
+Returns the type of the column. If called without an argument this returns the type as string, which would be either *text*, *number* or *date*. Sometimes you need more details about the type (such as the parsed date format), so you can access the [column type](Column Types) object via ``column.type(true)``.
