@@ -44,7 +44,9 @@ Returns the sum of all values in the column. Only works for column types that ar
 
 Datawrapper 2.0 supports three basic column types: text, numbers and dates.
 
-In text columns, column.val() always returns a string with the raw value.
+### Text columns
+
+In text columns, column.val() always returns a string with the raw value. Text columns cannot be assigned to quantitative [axes](Axes) in visualizations.
 
 ### Number columns
 
