@@ -6,7 +6,7 @@ The **column** is.
 
 Instantiates a new column with the name *name* and the data *rows*. Specifying the *type* is optional, if not provided the type will be guessed. Usually you don't need to instantiate columns yourself as they provided by the [dataset](Dataset).
 
-## Operating on columns
+### Operating on columns
 
 <a name="column_name" href="Column#wiki-column_name">#</a> column.<b>name</b>(<i>name</i>)
 
