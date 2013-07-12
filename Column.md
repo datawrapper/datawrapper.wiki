@@ -40,5 +40,6 @@ Returns an array with the minimum and maximum of all values in the column. Only 
 
 Returns the sum of all values in the column. Only works for column types that are convertable to numbers (which is true if they implement the toNum() function).
 
+## Column Types
 
-
+df
