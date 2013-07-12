@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Column**
 
-The **column** is.
+**Column** is the base class for data columns (sometimes also called data series) in Datawrapper. A column has a *column type* and stores a list of values as *rows*. Also they support common computations such as calculating the sum and the range of the data it holds.
 
 <a name="dw_column" href="Column#wiki-dw_column">#</a> dw.<b>column</b>(<i>name</i>, <i>rows</i>, <i>type</i>)
 
