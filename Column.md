@@ -12,9 +12,10 @@ Instantiates a new column with the name *name* and the data *rows*. Specifying t
 
 If called with no arguments this returns the name of the column. If you provide the *name* argument, it will be set as new column name.
 
-<a name="column_length" href="Column#wiki-column_name">#</a> column.<b>length</b>
+<a name="column_length" href="Column#wiki-column_length">#</a> column.<b>length</b>
 
 Returns the number of rows in the column.
 
+<a name="column_val" href="Column#wiki-column_val">#</a> column.<b>val</b>(<i>index</i>)
 
-
+Returns the parsed value in row *index*. The value will be parsed by the [column type](ColumnType) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
