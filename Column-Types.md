@@ -28,3 +28,4 @@ Full date (US) | **MM/DD/YYYY** | *11/29/1999*, *11-30-1999*
 Full date (EU) | **DD.MM.YYYY** | *29.11.1999*, *30-11-1999*
 Full time | **YYYY-MM-DD H:M:S** | *1999-11-29 12:00*, *1999-11-29 12:00:12*
 
+Note that parsing dates is sometimes ambiguous. For instance, the date 3/4/2012 can either be the third of April (EU) or the fourth of March (US). To avoid confusion you should try to convert your dates to the [ISO date format](http://xkcd.com/1179/).
