@@ -18,6 +18,6 @@ Name | Pattern | Examples
 -----|---------|---------
 Full year | **YYYY** | *1955*, *2013*
 Half year | **YYYY-H** | *2001 H1*, *1984-H2*
-| **H-YYYY** |  *H1/1999*
+ | **H-YYYY** |  *H1/1999*
 Quarter year | **YYYY-Q** | *2002Q1*, *2002/Q2*
-| **Q-YYYY** |  *Q3-2002*, *Q4/2004*
+ | **Q-YYYY** |  *Q3-2002*, *Q4/2004*
