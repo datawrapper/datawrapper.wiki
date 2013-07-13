@@ -1,13 +1,19 @@
-Datawrapper 2.0 supports three basic column types: text, numbers and dates.
+Datawrapper 2.0 supports three basic column types: text, numbers and dates. The [column](Column] class is smart enough to automatically detect the type. Therefor it tries to parse all values in each of the column types and counts the number of parsing errors. It will take the column type that produces the fewest parsing errors, up to a tolerance of 10% mis-parsed values. If no column type matches this criteria, the type will fall back to text.
 
 ### Text columns
 
-In text columns, column.val() always returns a string with the raw value. Text columns cannot be assigned to quantitative [axes](Axes) in visualizations.
+In text columns, column.val() always returns a string with the raw value. Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
 
 ### Number columns
 
 In **number columns**, the values are tried to be parsed as numbers. Different local number formats such as ``1,234.56`` or ``1 234,56`` are tested against a random sample of the column data. The format with the highest number of matches is used to parse the raw values as numbers.
 
-A special feature of number columns is that is doesn't count 'n/a strings' as parsing errors. Currently the following strings are interpreted as missing values: *"na"*, *"n/a"*, *"-"*, *":"*, *""*.
+A special feature of number columns is that is doesn't count 'n/a strings' as parsing errors. Currently the following strings are interpreted as missing values: ``na``, ``n/a``, ``-``, ``:``, and empty strings.
 
 ### Date columns
+
+Date columns try to to parse the values as dates. A couple of different date formats are tested, so that any of the following formats are recognized:
+
+Name | Pattern | Examples
+-----|---------|---------
+Full year | YYYY | *1955*, *2013*
