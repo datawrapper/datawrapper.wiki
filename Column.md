@@ -40,6 +40,10 @@ Returns an array with the minimum and maximum of all values in the column. Only 
 
 Returns the sum of all values in the column. Only works for column types that are convertable to numbers (which is true if they implement the toNum() function).
 
+<a name="column_filterRows" href="Column#wiki-column_filterRows">#</a> column.<b>filterRows</b>(<i>indexes</i>)
+
+Temporarily removes all rows whose index is not within the array *indexes*. A copy of the original rows is stored for reference. If called without arguments, ``filterRows`` restores the original rows.
+
 ## Column Types
 
 Datawrapper 2.0 supports three basic column types: text, numbers and dates.
