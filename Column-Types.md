@@ -16,4 +16,4 @@ Date columns try to to parse the values as dates. A couple of different date for
 
 Name | Pattern | Examples
 -----|---------|---------
-Full year | YYYY | *1955*, *2013*
+Full year | **YYYY** | *1955*, *2013*
