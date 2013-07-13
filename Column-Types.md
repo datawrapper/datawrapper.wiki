@@ -17,3 +17,5 @@ Date columns try to to parse the values as dates. A couple of different date for
 Name | Pattern | Examples
 -----|---------|---------
 Full year | **YYYY** | *1955*, *2013*
+Half year | **YYYY-H**, **H-YYYY** | *2001 H1*, *1984-H2*, *H1/1999*
+Quarter year | **YYYY-Q**, **Q-YYYY** | *2002Q1*, *2002 Q2*, *Q3-2002*, *2002/Q4*
