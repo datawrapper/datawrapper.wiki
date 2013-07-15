@@ -20,8 +20,14 @@ Returns an array of all [columns](Column) in the dataset.
 
 <a name="dataset_column" href="Dataset#wiki-dataset_column">#</a> dataset.<b>column</b>(<i>index_or_name</i>)
 
+Returns the column with the specified *index*. If instead of a Number a string is given, the column with the specified name is returned instead.
+
 <a name="dataset_numColumns" href="Dataset#wiki-dataset_numColumns">#</a> dataset.<b>numColumns</b>()
 
+Returns the number of columns.
+
 <a name="dataset_numRows" href="Dataset#wiki-dataset_numRows">#</a> dataset.<b>numRows</b>()
+
+Returns the number of rows of the first column.
 
 <a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>eachColumn</b>(func)
