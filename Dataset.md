@@ -2,6 +2,12 @@
 
 **Dataset** is the base class for datasets in Datawrapper. A dataset basically contains of a set of [columns](Column). Datasets are usually constructed by a [data source](Data source).
 
+```javascript
+datasource.dataset().done(function(dataset) {
+    console.log(dataset.columns());
+});
+```
+
 <a name="dw_dataset" href="Dataset#wiki-dw_dataset">#</a> dw.<b>dataset</b>(<i>columns</i>, <i>options</i>)
 
 ## Operating with datasets
