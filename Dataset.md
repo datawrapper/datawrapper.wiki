@@ -16,6 +16,8 @@ datasource.dataset().done(function(dataset) {
 
 <a name="dataset_columns" href="Dataset#wiki-dataset_columns">#</a> dataset.<b>columns</b>()
 
+Returns an array of all [columns](Column) in the dataset.
+
 <a name="dataset_column" href="Dataset#wiki-dataset_column">#</a> dataset.<b>column</b>(<i>index_or_name</i>)
 
 <a name="dataset_numColumns" href="Dataset#wiki-dataset_numColumns">#</a> dataset.<b>numColumns</b>()
