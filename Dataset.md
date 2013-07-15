@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Dataset**
 
-**Dataset** is the base class for datasets in Datawrapper. A dataset basically contains of a set of [columns](Column). Datasets are usually constructed by a [data source](Data source).
+**Dataset** is the base class for datasets in Datawrapper. A dataset basically contains of a set of [columns](Column) and provides a few convenient functions.
+
+Datasets are usually constructed by a [data source](Data source).
 
 ```javascript
 datasource.dataset().done(function(dataset) {
