@@ -14,4 +14,4 @@
 
 <a name="dataset_numRows" href="Dataset#wiki-dataset_numRows">#</a> dataset.<b>numRows</b>()
 
-<a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>coleachColumn</b>(func)
+<a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>eachColumn</b>(func)
