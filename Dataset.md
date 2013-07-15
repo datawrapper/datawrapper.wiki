@@ -31,3 +31,5 @@ Returns the number of columns.
 Returns the number of rows of the first column.
 
 <a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>eachColumn</b>(func)
+
+Applies a function over all columns values. This invokes a loop over all columns and calls *func* with the arguments *column* and *index*.
