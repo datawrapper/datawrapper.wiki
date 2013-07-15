@@ -1,1 +1,1 @@
-Welcome to the datawrapper wiki!
+[[JavaScript-API-Reference]]
