@@ -12,7 +12,7 @@ datasource.dataset().done(function(dataset) {
 
 <a name="dw_dataset" href="Dataset#wiki-dw_dataset">#</a> dw.<b>dataset</b>(<i>columns</i>, <i>options</i>)
 
-## Operating with datasets
+### Operating on datasets
 
 <a name="dataset_columns" href="Dataset#wiki-dataset_columns">#</a> dataset.<b>columns</b>()
 
