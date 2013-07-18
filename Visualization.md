@@ -26,6 +26,14 @@ Returns an array of strings that are used as *keys* within the visualization. Ke
 
 Returns the axes configuration. Until we have the chart axes editor (coming in 2.0) this configuration is computed automatically from the axes definition in the [visualization meta attributes](Visualization-Meta-Attributes).
 
+<a name="vis_setChart" href="Visualization#wiki-vis_setChart">#</a> visualization.<b>setChart</b>(<i>chart</i>)
+
+
+<a name="vis_setTheme" href="Visualization#wiki-vis_setTheme">#</a> visualization.<b>setTheme</b>(<i>theme</i>)
+
+You don't have to call *setTheme* if you already called *setChart*.
+
+
 <a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
 
 This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around [chart.get](Chart#chart_get).
