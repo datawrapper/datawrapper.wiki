@@ -13,3 +13,13 @@ var vis = new Datawrapper.Visualization.PieChart();
 visualization.render
 
 <a name="vis_render" href="Visualization#wiki-vis_render">#</a> visualization.<b>render</b>(<i>container</i>)
+
+Renders the visualization and appends it to the given *container* element. The default implementation of *render* is empty.
+
+<a name="vis_keys" href="Visualization#wiki-vis_keys">#</a> visualization.<b>keys</b>()
+
+Returns an array of strings that are used as *keys* within the visualization. Keys can be highlighted in the chart editor and a custom color can be assigned for each key. The default implementation looks for an axis named *labels* and returns its values if present.
+
+<a name="vis_axes" href="Visualization#wiki-vis_axes">#</a> visualization.<b>axes</b>()
+
+Returns the axes configuration. Until we have the chart axes editor (coming in 2.0) this configuration is computed automatically from the axes definition in the [visualization meta attributes](Visualization-Meta-Attributes).
