@@ -1,6 +1,6 @@
 This page describes the structure of the JavaScript class for each visualization. All these classes must be under the namespace ``Datawrapper.Visualization``.
 
-## Initialization
+### Initialization
 
 The visualization class is initialized using the **new** operator.
 
@@ -8,7 +8,7 @@ The visualization class is initialized using the **new** operator.
 var vis = new Datawrapper.Visualization.PieChart();
 ```
 
-## API
+### API
 
 visualization.render
 
