@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Visualization**
+
 This page describes the structure of the JavaScript class for each visualization. All these classes must be under the namespace ``Datawrapper.Visualization``.
 
 ### Initialization
