@@ -5,12 +5,16 @@ Visualizations are used to render charts.
 The following is a fictional API, used for discussion:
 
 ```javascript
-var chart, vis;
+var chart = dw.chart(attributes);
+```
 
-vis = dw.visualization.LineChart();
+### Operating on charts
 
-chart = dw.chart(attributes);
-chart.dataset().done(function() {
-   chart.render($('.chart'));
-});
+<a name="chart_get" href="Chart#wiki-chart_get">#</a> chart.<b>get</b>(<i>key</i>, <i>default</i>)
+
+Retrieves one of the direct attributes of a chart (such as *id* or *type*) as well as any of the settings stored in the metadata JSON field.
+
+```javascript
+chart.get('id');
+chart.get('metadata.describe.source-url');
 ```
