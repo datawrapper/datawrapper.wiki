@@ -28,6 +28,12 @@ Applies a function over all parsed values. This invokes a simple for loop over a
 
 Returns the type of the column. If called without an argument this returns the type as string, which would be either *text*, *number* or *date*. Sometimes you need more details about the type (such as the parsed date format), so you can access the [column type](Column Types) object via ``column.type(true)``.
 
+```javascript
+datecolumn.type()  // = 'date'
+datecolumn.type(true).name();  // = 'date'
+datecolumn.type(true).precision();  // = 'month'
+```
+
 <a name="column_raw" href="Column#wiki-column_raw">#</a> column.<b>raw</b>()
 
 Returns an array of the raw, unparsed values stored in the column.
@@ -43,4 +49,3 @@ Returns the sum of all values in the column. Only works for column types that ar
 <a name="column_filterRows" href="Column#wiki-column_filterRows">#</a> column.<b>filterRows</b>(<i>indexes</i>)
 
 Temporarily removes all rows whose index is not within the array *indexes*. A copy of the original rows is stored for reference. If called without arguments, ``filterRows`` restores the original rows.
-
