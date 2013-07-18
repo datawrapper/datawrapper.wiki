@@ -26,7 +26,7 @@ Returns the axes configuration. Until we have the chart axes editor (coming in 2
 
 <a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
 
-This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around ``vis.chart.get('metadata.visualize.' + key )``.
+This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around [chart.get](Chart#chart_get).
 
 ```javascript
 barChart.get('sort-values');  // true or false
