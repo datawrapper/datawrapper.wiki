@@ -18,3 +18,23 @@ Retrieves one of the direct attributes of a chart (such as *id* or *type*) as we
 chart.get('id');
 chart.get('metadata.describe.source-url');
 ```
+
+<a name="chart_set" href="Chart#wiki-chart_set">#</a> chart.<b>set</b>(<i>key</i>, <i>value</i>)
+
+Overrides one of the direct attributes of a chart (such as *id* or *type*) as well as any of the settings stored in the metadata JSON field. Note that the changes are not automatically synchronized with the data model on the server.
+
+```javascript
+chart.set('type', 'bar-chart');
+```
+
+In order to synchronize the attributes you need to listen to change events and then update your data source accordingly. In Datawrapper we use [dw.backend.syncChart](Synchronizing charts with UI elements) for that.
+
+<a name="chart_theme" href="Chart#wiki-chart_theme">#</a> chart.<b>theme</b>(<i>theme</i>)
+
+Gets or sets the theme.
+
+```javascript
+var defaultTheme = Datawrapper.Themes.Default;
+chart.theme(
+defaultTheme);
+```
