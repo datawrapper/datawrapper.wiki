@@ -24,6 +24,15 @@ Returns the parsed value in row *index*. The value will be parsed by the [column
 
 Applies a function over all parsed values. This invokes a simple for loop over all rows and calls *func* with the arguments *value* and *index*.
 
+```javascript
+sum = 0;
+column.each(function(value, index) {
+   sum += value;
+});
+// note that you can also use this:
+sum = column.total();
+```
+
 <a name="column_type" href="Column#wiki-column_type">#</a> column.<b>type</b>(<i>asObject</i>)
 
 Returns the type of the column. If called without an argument this returns the type as string, which would be either *text*, *number* or *date*. Sometimes you need more details about the type (such as the parsed date format), so you can access the [column type](Column Types) object via ``column.type(true)``.
