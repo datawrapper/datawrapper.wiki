@@ -27,6 +27,10 @@ var last = column.val(column.length-1);
 last = column.val(-1);
 ```
 
+<a name="column_values" href="Column#wiki-column_values">#</a> column.<b>values</b>()
+
+Returns the parsed values as an array.
+
 <a name="column_each" href="Column#wiki-column_each">#</a> column.<b>each</b>(<i>func</i>)
 
 Applies a function over all parsed values. This invokes a simple for loop over all rows and calls *func* with the arguments *value* and *index*.
