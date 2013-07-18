@@ -20,8 +20,7 @@ Returns the number of rows in the column.
 
 Returns the parsed value in row *index*. The value will be parsed by the [column type](Column#column-types) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
 
-```
-javascript
+```javascript
 var first = column.val(0);
 var last = column.val(column.length-1);
 // this also works:
