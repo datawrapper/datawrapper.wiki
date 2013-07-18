@@ -23,3 +23,20 @@ Returns an array of strings that are used as *keys* within the visualization. Ke
 <a name="vis_axes" href="Visualization#wiki-vis_axes">#</a> visualization.<b>axes</b>()
 
 Returns the axes configuration. Until we have the chart axes editor (coming in 2.0) this configuration is computed automatically from the axes definition in the [visualization meta attributes](Visualization-Meta-Attributes).
+
+<a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
+
+This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around ``vis.chart.get('metadata.visualize.' + key )``.
+
+```javascript
+barChart.get('sort-values');  // true or false
+```
+
+Missing documentation:
+
+* setTheme(theme)
+* setSize(width, height)
+* load(chart, callback)
+* warn()
+* translate()
+* checkBrowserCompatibility()
