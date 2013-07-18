@@ -63,6 +63,15 @@ Gets or sets the theme.
 
 ```javascript
 var defaultTheme = Datawrapper.Themes.Default;
-chart.theme(
-defaultTheme);
+chart.theme(defaultTheme);
+```
+
+<a name="chart_vis" href="Chart#wiki-chart_vis">#</a> chart.<b>vis</b>(<i>visualization</i>)
+
+Gets or sets the visualization.
+
+```javascript
+var lineChart = new Datawrapper.Visualization.LineChart();
+// initialize line chart...
+chart.vis(lineChart);
 ```
