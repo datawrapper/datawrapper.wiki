@@ -20,6 +20,14 @@ Returns the number of rows in the column.
 
 Returns the parsed value in row *index*. The value will be parsed by the [column type](Column#column-types) whenever you call this function. To make our lives easier, you can use negative indexes to get values from the end of the rows, e.g. ``column.val(-1)`` for the last value.
 
+```
+javascript
+var first = column.val(0);
+var last = column.val(column.length-1);
+// this also works:
+last = column.val(-1);
+```
+
 <a name="column_each" href="Column#wiki-column_each">#</a> column.<b>each</b>(<i>func</i>)
 
 Applies a function over all parsed values. This invokes a simple for loop over all rows and calls *func* with the arguments *value* and *index*.
