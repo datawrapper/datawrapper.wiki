@@ -29,6 +29,24 @@ chart.set('type', 'bar-chart');
 
 In order to synchronize the attributes you need to listen to change events and then update your data source accordingly. In Datawrapper we use [dw.backend.syncChart](Synchronizing charts with UI elements) for that.
 
+<a name="chart_load" href="Chart#wiki-chart_load">#</a> chart.<b>load</b>()
+
+Loads the chart data. Uses a [datasource](Datasource) to fetch some data, for instance from a CSV file, and convert it into a [dataset](Dataset). Returns a deferred.
+
+```javascript
+chart.load().done(function() {
+   // yay, the data has been loaded!
+});
+```
+
+<a name="chart_loaded" href="Chart#wiki-chart_loaded">#</a> chart.<b>loaded</b>(<i>callback</i>)
+
+If the dataset has been loaded already, this will immediately call the *callback* function with the chart as first argument. Otherwise the callback will be kept and executed as soon the dataset has been loaded.
+
+<a name="chart_dataset" href="Chart#wiki-chart_dataset">#</a> chart.<b>dataset</b>()
+
+Returns the loaded [dataset](Dataset).
+
 <a name="chart_theme" href="Chart#wiki-chart_theme">#</a> chart.<b>theme</b>(<i>theme</i>)
 
 Gets or sets the theme.
