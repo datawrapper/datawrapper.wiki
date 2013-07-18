@@ -10,7 +10,7 @@ dw.backend.syncChart(chart);
 
 ### Auto-synchronizing UI elements
 
-To synchronize chart attributes with UI elements you can call chart.sync, a function that was added to the chart by the *syncChart* call.
+To synchronize chart attributes with UI elements you can call chart.sync, a function that was added to the chart by the *syncChart* call. Then the current state of the chart attribute will be immediately reflected in the UI, and any following UI changes are being stored in the chart.
 
 ```javascript
 chart.sync('#my-checkbox', 'metadata.describe.transpose');
