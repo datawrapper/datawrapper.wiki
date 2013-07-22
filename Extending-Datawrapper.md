@@ -20,6 +20,12 @@ $ php /path/to/datawrapper/scripts/plugin.php install my-new-plugin
 Installed plugin my-new-plugin.
 ```
 
+It's a good idea to create an alias for the plugin install script, so next time you only have to type ``dw_plugin install my-new-plugin``:
+
+```
+$ alias dw_plugins='php /path/to/datawrapper/scripts/plugin.php'
+```
+
 ### Hooks-API
 
 
