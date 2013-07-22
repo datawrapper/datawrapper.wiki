@@ -31,17 +31,16 @@ In order to customize the behavior of Datawrapper you want to write some new cod
 
 In contrast to Wordpress plugins this scripts must define a class with a specific class name. The class name must start with *DatawrapperPlugin_* followed by the camel-cased plugin name. In our example this would be *DatawrapperPlugin_MyNewPlugin*. Furthermore the class must extend from *DatawrapperPlugin*. Once your plugin is installed, this class will be automatically loaded. After all plugins are loaded, the *init()* function of each plugin is executed.
 
-*/plugins/my-new-plugin/plugin.php*:
-
-```php
-class DatawrapperPlugin_MyNewPlugin extends DatawrapperPlugin {
-
-   public function init() {
-       // do some stuff here
-   }
-
-}
-```
+* */plugins/my-new-plugin/plugin.php*:  
+  ```php
+  class DatawrapperPlugin_MyNewPlugin extends DatawrapperPlugin {
+  
+     public function init() {
+         // do some stuff here
+     }
+  
+  }
+  ```
 
 In the next section we will cover the hook system which allows you to add new functionality to Datawrapper.
 
