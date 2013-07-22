@@ -7,7 +7,7 @@ With 1.4.4 we introduced a new plugin system that you can use to customize and e
 ### Hooks-API
 
 
-<a name="DatawrapperHooks_register" href="Extending Datawrapper#wiki-DatawrapperHooks_register">#</a> DatawrapperHooks.<b>register</b>(<i>hook_name</i>, <i>hook_function</i>)
+<a name="DatawrapperHooks_register" href="Extending Datawrapper#wiki-DatawrapperHooks_register">#</a> DatawrapperHooks::<b>register</b>(<i>hook_name</i>, <i>hook_function</i>)
 
 Called by the plugins who want the *hook_function* to be executed by the core on certain occasions.
 
@@ -20,7 +20,7 @@ function mymail($to, $subject, $body, $headers) {
 DatawrapperHooks::register('send_email', 'mymail');
 ```
 
-#### DatawrapperHooks::execute( *hook_name*, *args* )
+<a name="DatawrapperHooks_execute" href="Extending Datawrapper#wiki-DatawrapperHooks_execute">#</a> DatawrapperHooks::<b>execute</b>(<i>hook_name</i>, <i>args</i>)
 
 Called by the core to allow plugins execute their own code. This executes any function that has been registered for a hook.
 
