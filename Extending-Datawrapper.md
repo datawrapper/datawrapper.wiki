@@ -2,7 +2,14 @@ With 1.4.4 we introduced a new plugin system that you can use to customize and e
 
 ### The basic architecture of a plugin
 
+Creating a plugin is very easy. Just add a new folder inside  the [plugins](https://github.com/datawrapper/datawrapper/tree/master/plugins) folder and create a new text file with the name **package.json**.
 
+```json
+{
+    "name": "my-new-plugin",
+    "version": "0.1"
+}
+```
 
 ### Hooks-API
 
