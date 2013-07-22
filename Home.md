@@ -1,2 +1,6 @@
-* [[Extending-Datawrapper]] – Documentation of our new plugin system (1.4.4)
 * [[JavaScript-API-Reference]]
+
+### Extending Datawrapper
+
+* [Introduction to our new plugin system](Extending-Datawrapper)
+* [Datawrapper hooks](DatawrapperHooks)
