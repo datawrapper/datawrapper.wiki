@@ -1,7 +1,14 @@
-You can extend Datawrapper by creating a new plugin. Our plugin architecture was heavily inspired by the way Wordpress plugins work.
+With 1.4.4 we introduced a new plugin system that you can use to customize and extend Datawrapper to your own needs. Our plugin architecture was heavily inspired by Wordpress.
+
+### The basic architecture of a plugin
+
+
 
 ### Hooks-API
-#### DatawrapperHooks::register( *hook_name*, *hook_function* )
+
+
+<a name="DatawrapperHooks_register" href="Extending Datawrapper#wiki-DatawrapperHooks_register">#</a> DatawrapperHooks.<b>register</b>(<i>hook_name</i>, <i>hook_function</i>)
+
 Called by the plugins who want the *hook_function* to be executed by the core on certain occasions.
 
 Example plugin that hooks into mail sending process:
