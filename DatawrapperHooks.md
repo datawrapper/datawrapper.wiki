@@ -32,4 +32,6 @@ DatawrapperHooks::execute(
 
 <a name="CHART_AFTER_BODY" href="DatawrapperHooks#wiki-CHART_AFTER_BODY">#</a> DatawrapperHooks::<b>CHART_AFTER_BODY</b>
 
+This hook is executed in the chart template right before the closing body tag. This is the perfect place to add some custom HTML/Javascript to the chart, e.g. for adding your own web analytics code snippet.
+
 <a name="CHART_HTML_HEAD" href="DatawrapperHooks#wiki-CHART_HTML_HEAD">#</a> DatawrapperHooks::<b>CHART_HTML_HEAD</b>
