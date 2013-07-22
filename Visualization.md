@@ -29,6 +29,7 @@ If called without parameters this returns an object with the axes ids as keys an
 ```javascript
 lineChart.axes();
 // returns { x: 'Date', y1: ['Germany', 'UK', 'France'], y2: false }
+var firstLabel = barChart.axes(true).labels.val(0);
 ```
 
 <a name="vis_setChart" href="Visualization#wiki-vis_setChart">#</a> visualization.<b>setChart</b>(<i>chart</i>)
