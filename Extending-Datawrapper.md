@@ -29,7 +29,7 @@ $ alias dw_plugin='php /path/to/datawrapper/scripts/plugin.php'
 
 In order to customize the behavior of Datawrapper you want to write some new code. To do so you must create the plugin base class under the filename ``/plugins/my-new-plugin/plugin.php``.
 
-In contrast to Wordpress plugins this scripts must define a class with a specific class name. The class name must start with *DatawrapperPlugin_* followed by the camel-cased plugin name. In our example this would be *DatawrapperPlugin_MyNewPlugin*. Furthermore the class must extend from *DatawrapperPlugin*. Once your plugin is installed, this class will be automatically loaded.
+In contrast to Wordpress plugins this scripts must define a class with a specific class name. The class name must start with *DatawrapperPlugin_* followed by the camel-cased plugin name. In our example this would be *DatawrapperPlugin_MyNewPlugin*. Furthermore the class must extend from *DatawrapperPlugin*. Once your plugin is installed, this class will be automatically loaded. After all plugins are loaded, the *init()* function of each plugin is executed.
 
 */plugins/my-new-plugin/plugin.php*:
 
@@ -43,39 +43,8 @@ class DatawrapperPlugin_MyNewPlugin extends DatawrapperPlugin {
 }
 ```
 
+In the next section we will cover the hook system which allows you to add new functionality to Datawrapper.
 
-
-
-### Hooks-API
-
-
-<a name="DatawrapperHooks_register" href="Extending Datawrapper#wiki-DatawrapperHooks_register">#</a> DatawrapperHooks::<b>register</b>(<i>hook_name</i>, <i>hook_function</i>)
-
-Called by the plugins who want the *hook_function* to be executed by the core on certain occasions.
-
-Example plugin that hooks into mail sending process:
-
-```php    
-function mymail($to, $subject, $body, $headers) {
-   return mail($to, $subject, $body, $headers);
-}
-DatawrapperHooks::register('send_email', 'mymail');
-```
-
-<a name="DatawrapperHooks_execute" href="Extending Datawrapper#wiki-DatawrapperHooks_execute">#</a> DatawrapperHooks::<b>execute</b>(<i>hook_name</i>, <i>args</i>)
-
-Called by the core to allow plugins execute their own code. This executes any function that has been registered for a hook.
-
-Example code that sends mail via hook functions:
-
-```php
-DatawrapperHooks::execute(
-   "send_email",
-   "john@example.org",
-   "Hello world",
-   "Hi John, hope you're fine."
-);
-```
 
 ### Adding visualizations
 
