@@ -37,7 +37,7 @@ var firstLabel = barChart.axes(true).labels.val(0);
 
 <a name="vis_setTheme" href="Visualization#wiki-vis_setTheme">#</a> visualization.<b>setTheme</b>(<i>theme</i>)
 
-You don't have to call *setTheme* if you already called *setChart*.
+Sets the theme for the visualization. Some properties are automatically copied from camel-case to CSS property syntax for convenience. Note that you don't have to explicitly call *setTheme* if you already called *setChart*.
 
 
 <a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
