@@ -30,4 +30,4 @@ DatawrapperHooks::execute(
 
 ### Core Hooks
 
-<a name="CHART_AFTER_BODY" href="DatawrapperHooks#wiki-CHART_AFTER_BODY">#</a> DatawrapperHooks::**CHART_AFTER_BODY**
+<a name="CHART_AFTER_BODY" href="DatawrapperHooks#wiki-CHART_AFTER_BODY">#</a> DatawrapperHooks::<b>CHART_AFTER_BODY</b>
