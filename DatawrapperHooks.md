@@ -27,3 +27,8 @@ DatawrapperHooks::execute(
    "Hi John, hope you're fine."
 );
 ```
+
+### Core Hooks
+
+<a name="CHART_AFTER_BODY" href="DatawrapperHooks#wiki-CHART_AFTER_BODY">#</a> CHART_AFTER_BODY()
+
