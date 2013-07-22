@@ -13,6 +13,13 @@ Creating a plugin is very easy. Just add a new folder inside  the [plugins](http
 }
 ```
 
+And that's it. You have now written a new dummy plugin that does nothing at all. You can install it using
+
+```bash
+$ php /path/to/datawrapper/scripts/plugin.php install my-new-plugin
+Installed plugin my-new-plugin.
+```
+
 ### Hooks-API
 
 
