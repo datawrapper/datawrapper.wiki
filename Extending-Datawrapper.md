@@ -25,7 +25,7 @@ It's a good idea to create an alias for the plugin install script, so next time 
 $ alias dw_plugin='php /path/to/datawrapper/scripts/plugin.php'
 ```
 
-#### Adding some functionality to the plugin
+### Adding some functionality to the plugin
 
 In order to customize the behavior of Datawrapper you want to write some new code. To do so you must create the plugin base class under the filename ``/plugins/my-new-plugin/plugin.php``.
 
@@ -44,6 +44,9 @@ In contrast to Wordpress plugins this scripts must define a class with a specifi
 
 In the next section we will cover the hook system which allows you to add new functionality to Datawrapper.
 
+### Providing static assets with a plugin
+
+In contrast to Wordpress, Datawrapper plugins are located *outside* the web root (/www). That means that by default, no plugin file can be accessed via web url...
 
 ### Adding visualizations
 
