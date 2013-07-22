@@ -23,7 +23,19 @@ Installed plugin my-new-plugin.
 It's a good idea to create an alias for the plugin install script, so next time you only have to type ``dw_plugin install my-new-plugin``:
 
 ```
-$ alias dw_plugins='php /path/to/datawrapper/scripts/plugin.php'
+$ alias dw_plugin='php /path/to/datawrapper/scripts/plugin.php'
+```
+
+#### Adding some functionality to the plugin
+
+In order to customize the behavior of Datawrapper you want to write some new code. To do so you must create the plugin base class under the filename ``/plugins/my-new-plugin/plugin.php``.
+
+In contrast to Wordpress plugins this scripts must define a class with a specific class name. The class name must start with *DatawrapperPlugin_* followed by the camel-cased plugin name. In our example this would be *DatawrapperPlugin_MyNewPlugin*. Furthermore the class must extend from *DatawrapperPlugin*.
+
+```php
+class DatawrapperPlugin_MyNewPlugin extends DatawrapperPlugin {
+
+}
 ```
 
 ### Hooks-API
