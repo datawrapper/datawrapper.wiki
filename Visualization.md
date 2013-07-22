@@ -42,17 +42,31 @@ Sets the theme for the visualization. Some properties are automatically copied f
 
 <a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
 
-This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around [chart.get](Chart#chart_get).
+This function can be used to retrieve [visualization options](Visualization Options). This is just a short-hand wrapper around [chart.get](Chart#wiki-chart_get).
 
 ```javascript
 barChart.get('sort-values');  // true or false
+barChart.chart.get('metadata.visualize.sort-values');  // does the same as above
+```
+
+<a name="vis_setSize" href="Visualization#wiki-vis_setSize">#</a> visualization.<b>setSize</b>(<i>width</i>, <i>height</i>)
+
+This is used by the core to set the desired dimensions of the visualization, depending on the total window size and other HTML content such as title, description, footer, etc.
+
+<a name="vis_checkBrowserCompatibility" href="Visualization#wiki-vis_checkBrowserCompatibility">#</a> visualization.<b>checkBrowserCompatibility</b>()
+
+This function is called by the core to check if a visualization can be rendered in the current environment (browser). If it returns false, the chart is redirected to a static replacement. By default this function returns true, so if a visualization depends on modern browser technologies, such as SVG, you should implement it to test for SVG availability.
+
+```javascript
+// excerpt from raphael-chart.js
+
+checkBrowserCompatibility: function() {
+   return window['Raphael'] && Raphael.type;
+}
 ```
 
 Missing documentation:
 
-* setTheme(theme)
-* setSize(width, height)
-* load(chart, callback)
 * warn()
 * translate()
 * checkBrowserCompatibility()
