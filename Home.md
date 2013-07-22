@@ -2,5 +2,5 @@
 
 #### Extending Datawrapper
 
-* [Introduction to our new plugin system](Extending-Datawrapper)
-* [Datawrapper hooks](DatawrapperHooks)
+* [Introduction to our new plugin system](wiki/Extending-Datawrapper)
+* [Datawrapper hooks](wiki/DatawrapperHooks)
