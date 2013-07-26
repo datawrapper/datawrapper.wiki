@@ -28,6 +28,12 @@ DatawrapperHooks::execute(
 );
 ```
 
+**Execute a hook in a template (twig file)**
+
+Use the `{{ hook }}` fonction like that:
+
+    {{ hook('hook_name', arg1, arg2) }}
+
 ### Core Hooks
 
 <a name="CHART_AFTER_BODY" href="DatawrapperHooks#wiki-CHART_AFTER_BODY">#</a> DatawrapperHooks::<b>CHART_AFTER_BODY</b>
