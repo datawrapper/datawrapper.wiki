@@ -5,6 +5,17 @@
 
 Registers a new visualization to Datawrapper.
 
+```php
+// code executed within your plugins init function
+$attributes = array(
+   "id" => "line-chart"
+   "title" => "Line chart",
+   "extends" => "raphael-chart",
+   ...
+);
+DatawrapperVisualization::register($this, $attributes);
+```
+
 <a name="DatawrapperVisualization_get" href="DatawrapperVisualization#wiki-DatawrapperVisualization_get">#</a> DatawrapperVisualization::<b>get</b>(<i>$vis_id</i>)
 
 Returns the attribute array of the visualization *$vis_id*.
