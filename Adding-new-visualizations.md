@@ -26,7 +26,7 @@ class MySimplePlugin extends DatawrapperPlugin {
 
 #### The JavaScript renderer
 
-The real heart of each visualization is a JavaScript class that does the actual job of visualizing a [dataset](Dataset) in a [chart](Chart).
+Then there is the JavaScript renderer, which is really the heart of each visualization. It's where you put the actual visualizing code. Inside the class you have access to the [dataset](Dataset), the [chart](Chart), and the [theme](Theme).
 
 ```javascript
 (function() {
