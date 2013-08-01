@@ -1,6 +1,6 @@
+> [Wiki](Home) ▸ **Extending Datawrapper**
 
-
-With 1.4.4 we introduced a new plugin system that you can use to customize and extend Datawrapper to your own needs. Our plugin architecture was heavily inspired by Wordpress.
+With 1.5 we introduced a new plugin system that you can use to customize and extend Datawrapper to your own needs. Our plugin architecture was heavily inspired by Wordpress.
 
 * [[Adding new visualizations]]
 
