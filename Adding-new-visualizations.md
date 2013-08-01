@@ -4,8 +4,29 @@ Visualizations are provided by [plugins].
 
 ### The anatomy of a visualization
 
+
+
+#### The container plugin
+
+Each visualization needs to be registered at the Datawrapper core. To do so you need a plugin. One plugin can add a single visualization or multiple visualizations at the same time.
+
+```php
+class MySimplePlugin extends DatawrapperPlugin {
+
+   function init() {
+       $attributes = array(
+           "id" => "my-simple-vis",
+           "title" => "My simple visualization"
+       );
+       DatawrapperVisualization::register($this, $attributes);
+   }
+
+}
+```
+
 #### The JavaScript renderer
-The heart of each visualization is a JavaScript class that does the actual job of visualizing a [dataset](Dataset) in a [chart](Chart).
+
+The real heart of each visualization is a JavaScript class that does the actual job of visualizing a [dataset](Dataset) in a [chart](Chart).
 
 ```javascript
 (function() {
@@ -21,11 +42,4 @@ The heart of each visualization is a JavaScript class that does the actual job o
 
 }).call(this);
 ```
-
-#### The visualization attributes
-
-Every visualization is described by a.
-
-
-To register the visualization you need to have create plugin that calls the PHP API [DatawrapperVisualization::register()](DatawrapperVisualization#wiki-DatawrapperVisualization_register).
 
