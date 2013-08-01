@@ -8,7 +8,7 @@ Visualizations are provided by [plugins].
 
 #### The container plugin
 
-Each visualization needs to be registered at the Datawrapper core. To do so you need a plugin. One plugin can add a single visualization or multiple visualizations at the same time.
+Each visualization needs to be registered at the Datawrapper core. To do so you need a plugin. One plugin can add a single visualization or multiple visualizations at the same time. To the [registration call](https://github.com/datawrapper/datawrapper/wiki/DatawrapperVisualization#wiki-DatawrapperVisualization_register) you pass an instance of the container plugin and the [attributes array](Visualization-attributes). These attributes will control a lot of things, starting with the title that is shown in the [chart editor](Chart editor) up to the options it provides for users to customize the rendering.
 
 ```php
 class MySimplePlugin extends DatawrapperPlugin {
@@ -42,4 +42,3 @@ The real heart of each visualization is a JavaScript class that does the actual 
 
 }).call(this);
 ```
-
