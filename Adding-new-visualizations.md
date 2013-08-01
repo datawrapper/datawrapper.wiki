@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Extending Datawrapper]] ▸ **Adding new visualizations**
+
 A **visualization** is a unique entity on Datawrapper.
 
 Visualizations are provided by [plugins].
