@@ -54,9 +54,9 @@ datecolumn.type(true).name();  // = 'date'
 datecolumn.type(true).precision();  // = 'month'
 ```
 
-<a name="column_raw" href="Column#wiki-column_raw">#</a> column.<b>raw</b>()
+<a name="column_raw" href="Column#wiki-column_raw">#</a> column.<b>raw</b>(<i>row</i>, <i>newValue</i>)
 
-Returns an array of the raw, unparsed values stored in the column.
+If called without any arguments *raw()* returns an array of all the raw, unparsed values stored in the column. If you provide only the <i>row</i> argument you will only get the raw value of this row. If <i>newValue</i> is also provided the function will set it as new value.
 
 <a name="column_range" href="Column#wiki-column_range">#</a> column.<b>range</b>()
 
