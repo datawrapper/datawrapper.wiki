@@ -14,35 +14,6 @@ datasource.dataset().done(function(dataset) {
 
 ### Operating on datasets
 
-<a name="dataset_config" href="Dataset#wiki-dataset_config">#</a> dataset.<b>config</b>(<i>config</i>)
-
-Called without arguments this function returns the current dataset configuration, otherwise it will set a new configuration. The config object can specify the output format for each column, overwrite the auto-detected column type and store data changes.
-
-Sample configuration:
-
-```json
-{
-   "force-type": {
-       "population": "number"
-   },
-   "output-format": {
-        "population": {
-            "prepend": "",
-            "append": "€",
-            ""
-        }
-   },
-   "data-changes": [
-       {
-           "column": "population",
-           "row": 23,
-           "old-value": 12145,
-           "new-value": 12345
-       }
-   ]
-}
-```
-
 <a name="dataset_columns" href="Dataset#wiki-dataset_columns">#</a> dataset.<b>columns</b>()
 
 Returns an array of all [columns](Column) in the dataset.
