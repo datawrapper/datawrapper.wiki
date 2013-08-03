@@ -77,7 +77,7 @@ Returns a function that takes parsed values as input and returns nicely formatte
 ```javascript
 var column = dataset.column('population'),
     fmt = column.format();
-column.each(function(v) {
-    console.log(fmt(v));
+column.each(function(value) {
+    console.log(fmt(value));
 });
 ```
