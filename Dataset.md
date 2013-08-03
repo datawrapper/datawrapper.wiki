@@ -31,7 +31,15 @@ Sample configuration:
             "append": "€",
             ""
         }
-   }
+   },
+   "data-changes": [
+       {
+           "column": "population",
+           "row": 23,
+           "old-value": 12145,
+           "new-value": 12345
+       }
+   ]
 }
 ```
 
