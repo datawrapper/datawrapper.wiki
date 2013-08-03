@@ -14,6 +14,10 @@ datasource.dataset().done(function(dataset) {
 
 ### Operating on datasets
 
+<a name="dataset_config" href="Dataset#wiki-dataset_config">#</a> dataset.<b>config</b>(<i>config</i>)
+
+Called without arguments this function returns the current dataset configuration, otherwise it will set a new configuration.
+
 <a name="dataset_columns" href="Dataset#wiki-dataset_columns">#</a> dataset.<b>columns</b>()
 
 Returns an array of all [columns](Column) in the dataset.
