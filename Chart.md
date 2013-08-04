@@ -80,7 +80,7 @@ chart.vis(lineChart);
 
 <a name="chart_columnFormatter" href="Chart#wiki-chart_columnFormatter">#</a> chart.<b>columnFormatter</b>(<i>column</i>)
 
-Returns a function to convert values of a given row into nicely formatted strings.
+Returns a function to convert values of a given column into nicely formatted strings. The behavior of the format function usually depends on the column type, the locale, the data input precision and user preferences (as set in descripe step in chart editor).
 
 ```javascript
 var dateColumn = chart.dataset().column('TIME'),
