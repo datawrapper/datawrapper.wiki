@@ -70,14 +70,3 @@ Returns the sum of all values in the column. Only works for column types that ar
 
 Temporarily removes all rows whose index is not within the array *indexes*. A copy of the original rows is stored for reference. If called without arguments, ``filterRows`` restores the original rows.
 
-<a name="column_format" href="Column#wiki-column_format">#</a> column.<b>format</b>()
-
-Returns a function that takes parsed values as input and returns nicely formatted string representations.
-
-```javascript
-var column = dataset.column('population'),
-    fmt = column.format();
-column.each(function(value) {
-    console.log(fmt(value));
-});
-```
