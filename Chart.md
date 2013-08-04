@@ -77,3 +77,16 @@ var lineChart = new Datawrapper.Visualization.LineChart();
 // initialize line chart...
 chart.vis(lineChart);
 ```
+
+<a name="chart_columnFormatter" href="Chart#wiki-chart_columnFormatter">#</a> chart.<b>columnFormatter</b>(<i>column</i>)
+
+Returns a function to convert values of a given row into nicely formatted strings.
+
+```javascript
+var dateColumn = chart.dataset().column('TIME'),
+    fmt = chart.columnFormatter(dateColumn);
+
+dateColumn.each(function(date) {
+    console.log(fmt(date));
+});
+```
