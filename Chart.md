@@ -84,9 +84,16 @@ Returns a function to convert values of a given column into nicely formatted str
 
 ```javascript
 var dateColumn = chart.dataset().column('TIME'),
-    fmt = chart.columnFormatter(dateColumn);
+    formatter = chart.columnFormatter(dateColumn);
 
 dateColumn.each(function(date) {
-    console.log(fmt(date));
+    console.log(formatter(date));
 });
 ```
+
+By default the formatter function uses the short format (the formatted number without prepending and appending any text). To get the long format you need to pass true a second parameter.
+
+```javascript
+formatter(value); // short format, e.g. "12.3"
+formatter(value, true); // long format, e.g. "USD 12.3"
+```  
