@@ -10,7 +10,11 @@ Instantiates a new column with the name *name* and the data *rows*. Specifying t
 
 <a name="column_name" href="Column#wiki-column_name">#</a> column.<b>name</b>(<i>name</i>)
 
-If called with no arguments this returns the name of the column. If you provide the *name* argument, it will be set as new column name.
+If called with no arguments, returns the internal name of the column. If you provide the *name* argument, it will be set as new column name. Setting the column name is intended for configuration persistence and should not be used for presentation (use the column.<b>title</b> method for that purpose).
+
+<a name="column_title" href="Column#wiki-column_title">#</a> column.<b>title</b>(<i>title</i>)
+
+If called with no arguments, returns the human-readable title of the column. If the *title* was not set, returns the *name* of the column. If you provide the *title* argument, it will be set as new column title. Setting the column title is intended for presentation.
 
 <a name="column_length" href="Column#wiki-column_length">#</a> column.<b>length</b>
 
@@ -69,4 +73,3 @@ Returns the sum of all values in the column. Only works for column types that ar
 <a name="column_filterRows" href="Column#wiki-column_filterRows">#</a> column.<b>filterRows</b>(<i>indexes</i>)
 
 Temporarily removes all rows whose index is not within the array *indexes*. A copy of the original rows is stored for reference. If called without arguments, ``filterRows`` restores the original rows.
-
