@@ -1,10 +1,6 @@
 > [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Data Sources**
 
-All data sources are stored under the namespace dw.<b>datasource</b>.
-
-### Delimited texts aka CSV/TSV
-
-Right now this is the only implemented data source.
+All data sources are stored under the namespace dw.<b>datasource</b>. Right now there is only one datasource  implemented for delimited texts, but others will be added in later versions.
 
 <a name="delimited" href="Data-Sources#wiki-delimited">#</a> dw.datasource.<b>delimited</b>(<i>options</i>)
 
