@@ -1,6 +1,28 @@
-Datawrapper 2.0 supports three basic column types: text, numbers and dates. The [column](Column] class is smart enough to automatically detect the type. Therefor it tries to parse all values in each of the column types and counts the number of parsing errors. It will take the column type that produces the fewest parsing errors, up to a tolerance of 10% mis-parsed values. If no column type matches this criteria, the type will fall back to text.
+> [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Column Types**
+
+Datawrapper 1.5 supports three basic column types: text, numbers and dates. The [column](Column] class is smart enough to automatically detect the type. Therefor it tries to parse all values in each of the column types and counts the number of parsing errors. It will take the column type that produces the fewest parsing errors, up to a tolerance of 10% mis-parsed values. If no column type matches this criteria, the type will fall back to text.
+
+All column types are stored under the namespace **dw.column.types**.
+
+Usually the column type is instantiated by the [column](Column). You can use [column.type()](Column#wiki-column_type) to get a reference to the type class. 
+
+```javascript
+var type = column.type(true);
+
+```
+
+
 
 ### Text columns
+
+<a name="dw_column_types_text" href="Column-Types#wiki-dw_column_types_text">#</a> dw.column.types.<b>text</b>()
+
+Instantiates a text column type.
+
+```
+var type = dw.columns.type.text();
+
+```
 
 In text columns, column.val() always returns a string with the raw value. Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
 
