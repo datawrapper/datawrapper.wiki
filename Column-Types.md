@@ -35,23 +35,23 @@ Returns a function that converts parsed values into human-readable formatted str
 
 Instantiates a text column type. In text columns, column.val() always returns a string with the raw value.
 
-<a name="dw_column_types_number" href="Column-Types#wiki-dw_column_types_number">#</a> dw.column.types.<b>number</b>(<i>sample</i>)
-
-Instantiates a number column type.
-
-<a name="dw_column_types_date" href="Column-Types#wiki-dw_column_types_date">#</a> dw.column.types.<b>date</b>(<i>sample</i>)
-
-Instantiates a date column type.
-
  Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
 
 ### Number columns
+
+<a name="dw_column_types_number" href="Column-Types#wiki-dw_column_types_number">#</a> dw.column.types.<b>number</b>(<i>sample</i>)
+
+Instantiates a number column type.
 
 In **number columns**, the values are tried to be parsed as numbers. Different local number formats such as ``1,234.56`` or ``1 234,56`` are tested against a random sample of the column data. The format with the highest number of matches is used to parse the raw values as numbers.
 
 A special feature of number columns is that is doesn't count 'n/a strings' as parsing errors. Currently the following strings are interpreted as missing values: ``na``, ``n/a``, ``-``, ``:``, and empty strings.
 
 ### Date columns
+
+<a name="dw_column_types_date" href="Column-Types#wiki-dw_column_types_date">#</a> dw.column.types.<b>date</b>(<i>sample</i>)
+
+Instantiates a date column type. The date format is guessed from the sample.
 
 Date columns try to to parse the values as dates. A couple of different date formats are tested, so that any of the following formats are recognized:
 
