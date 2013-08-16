@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[JavaScript-API-Reference]] ▸ **Data Sources**
 
-All data sources are stored under the namespace dw.**datasource**
+All data sources are stored under the namespace dw.<b>datasource</b>.
 
 ### Delimited texts
 
