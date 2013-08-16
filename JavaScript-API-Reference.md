@@ -9,4 +9,4 @@ Everything in the new core 2.0 is scoped under the `dw` namespace.
 * [[Visualization]]
 * [[Theme]]
 * [[Utils]]
-* [[Datasources]]
+* [[Data Sources]]
