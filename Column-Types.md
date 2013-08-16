@@ -10,15 +10,17 @@ Usually the column type is instantiated by the [column](Column). You can use [co
 var type = column.type(true);
 ```
 
-### Basic interface
+### Common interface
+
+The following interface is implemented by all column types.
 
 <a name="type_name" href="Column-Types#wiki-type_name">#</a> type.<b>name</b>()
 
-Returns either "text", "number" or "date".
+Returns the column type name, which is either "text", "number" or "date".
 
 <a name="type_parse" href="Column-Types#wiki-type_parse">#</a> type.<b>parse</b>()
 
-Tries to parse a raw string value into a native data type, e.g. Number or Date. If parsing fails, the error counter will be incremented and the raw value is returned.
+Tries to parse a raw string value into a native data type, e.g. a Number or Date. If parsing fails, the error counter will be incremented and the raw value is returned.
 
 <a name="type_errors" href="Column-Types#wiki-type_errors">#</a> type.<b>errors</b>()
 
@@ -41,11 +43,9 @@ Instantiates a text column type. In text columns, column.val() always returns a 
 
 <a name="dw_column_types_number" href="Column-Types#wiki-dw_column_types_number">#</a> dw.column.types.<b>number</b>(<i>sample</i>)
 
-Instantiates a number column type.
+Instantiates a number column type. The number format is guessed from the values provided in the *samples* list. The format detection checks all sample values against a set of regular expressions and finally picks the one where the most numbers match the format. The number formats include different local number formats such as ``1,234.56`` or ``1 234,56``.
 
-In **number columns**, the values are tried to be parsed as numbers. Different local number formats such as ``1,234.56`` or ``1 234,56`` are tested against a random sample of the column data. The format with the highest number of matches is used to parse the raw values as numbers.
-
-A special feature of number columns is that is doesn't count 'n/a strings' as parsing errors. Currently the following strings are interpreted as missing values: ``na``, ``n/a``, ``-``, ``:``, and empty strings.
+A special feature of number columns is that is doesn't count missing values as parsing errors. Currently the following strings are interpreted as such: ``na``, ``n/a``, ``-``, ``:``, and empty strings.
 
 ### Date columns
 
