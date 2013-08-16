@@ -30,15 +30,6 @@ Returns the number of parsing errors since instantiation of the column type clas
 
 Returns a function that converts parsed values into human-readable formatted strings which are then displayed in charts.
 
-
-### Text columns
-
-<a name="dw_column_types_text" href="Column-Types#wiki-dw_column_types_text">#</a> dw.column.types.<b>text</b>()
-
-Instantiates a text column type. In text columns, column.val() always returns a string with the raw value.
-
- Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
-
 ### Number columns
 
 <a name="dw_column_types_number" href="Column-Types#wiki-dw_column_types_number">#</a> dw.column.types.<b>number</b>(<i>sample</i>)
@@ -70,3 +61,9 @@ Full date (EU) | **DD.MM.YYYY** | *29.11.1999*, *30-11-1999*
 Full time | **YYYY-MM-DD H:M:S** | *1999-11-29 12:00*, *1999-11-29 12:00:12*
 
 Note that parsing dates is sometimes ambiguous. For instance, the date 3/4/2012 can either be the third of April (EU) or the fourth of March (US). To avoid confusion you should try to convert your dates to the [ISO date format](http://xkcd.com/1179/).
+
+### Text columns
+
+<a name="dw_column_types_text" href="Column-Types#wiki-dw_column_types_text">#</a> dw.column.types.<b>text</b>()
+
+Instantiates a text column type, which is the least interesting of all types. In text columns, [parse()](#type_parse) will always return the raw value, and [errors()](#type_errors) will always return 0.
