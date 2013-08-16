@@ -2,7 +2,7 @@
 
 All data sources are stored under the namespace dw.<b>datasource</b>.
 
-### Delimited texts
+### Delimited texts aka CSV/TSV
 
 Right now this is the only implemented data source.
 
@@ -25,3 +25,13 @@ var options = {
 }
 ```
 
+<a name="datasource_dataset" href="Data-Sources#wiki-datasource_dataset">#</a> datasource.<b>dataset</b>()
+
+This function returns a [Deferred](http://api.jquery.com/category/deferred-object/) which is resolved as soon the [dataset](Dataset) is loaded and parsed. The dataset itself will be passed as first argument to the *done* callback.
+
+```javascript
+var datasource = dw.datasource.delimited(options);
+datasource.dataset().done(function(dataset) {
+   // ready to do something with the dataset
+});
+```
