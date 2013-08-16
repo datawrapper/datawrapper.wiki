@@ -10,17 +10,18 @@ Right now this is the only implemented data source.
 
 Instantiates a new data source for reading data stored in delimited text format, such as CSV or TSV.
 
-The options define how the 
-
 ```javascript
 var options = {
+   // url of the CSV file
+   url: "mydata.csv",
+   // alternatively to providing the url, the raw csv data can be passed to:
+   csv: "Year\tCountry\tValue\n2010\tUK\t123\n...",
    // should the table be transposed before processing?
    transpose: false,
-
    // should the first row be interpreted as column names?
    firstRowIsHeader: true,
-
    // the number of rows to skip 
    skipRows: 0
 }
 ```
+
