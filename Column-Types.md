@@ -8,23 +8,42 @@ Usually the column type is instantiated by the [column](Column). You can use [co
 
 ```javascript
 var type = column.type(true);
-
 ```
 
+### Basic interface
+
+<a name="type_name" href="Column-Types#wiki-type_name">#</a> type.<b>name</b>()
+
+Returns either "text", "number" or "date".
+
+<a name="type_parse" href="Column-Types#wiki-type_parse">#</a> type.<b>parse</b>()
+
+Tries to parse a raw string value into a native data type, e.g. Number or Date. If parsing fails, the error counter will be incremented and the raw value is returned.
+
+<a name="type_errors" href="Column-Types#wiki-type_errors">#</a> type.<b>errors</b>()
+
+Returns the number of parsing errors since instantiation of the column type class.
+
+<a name="type_formatter" href="Column-Types#wiki-type_formatter">#</a> type.<b>formatter</b>()
+
+Returns a function that converts parsed values into human-readable formatted strings which are then displayed in charts.
 
 
 ### Text columns
 
 <a name="dw_column_types_text" href="Column-Types#wiki-dw_column_types_text">#</a> dw.column.types.<b>text</b>()
 
-Instantiates a text column type.
+Instantiates a text column type. In text columns, column.val() always returns a string with the raw value.
 
-```
-var type = dw.columns.type.text();
+<a name="dw_column_types_number" href="Column-Types#wiki-dw_column_types_number">#</a> dw.column.types.<b>number</b>(<i>sample</i>)
 
-```
+Instantiates a number column type.
 
-In text columns, column.val() always returns a string with the raw value. Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
+<a name="dw_column_types_date" href="Column-Types#wiki-dw_column_types_date">#</a> dw.column.types.<b>date</b>(<i>sample</i>)
+
+Instantiates a date column type.
+
+ Text columns cannot be assigned to quantitative [axes](Axes) in visualizations. Not much to say about this.
 
 ### Number columns
 
