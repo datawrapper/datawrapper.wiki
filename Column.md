@@ -48,14 +48,14 @@ column.each(function(value, index) {
 sum = column.total();
 ```
 
-<a name="column_type" href="Column#wiki-column_type">#</a> column.<b>type</b>(<i>asObject</i>)
+<a name="column_type" href="Column#wiki-column_type">#</a> column.<b>type</b>(<i>asObjectorNewType</i>)
 
-Returns the type of the column. If called without an argument this returns the type as string, which would be either *text*, *number* or *date*. Sometimes you need more details about the type (such as the parsed date format), so you can access the [column type](Column Types) object via ``column.type(true)``.
+If called without an argument **type** returns the column type as string, which would be either *text*, *number* or *date*. If called with *true* as first argument the column type is returned as [object](Column Types). If called with a string as first argument ``type()`` will set a new column type.
 
 ```javascript
-datecolumn.type()  // = 'date'
-datecolumn.type(true).name();  // = 'date'
-datecolumn.type(true).precision();  // = 'month'
+datecolumn.type()  // returns column type as string, eg. 'date'
+datecolumn.type(true);  // returns column type as object, eg. dw.column.types.date()
+datecolumn.type('text');  // sets the column type to 'text'
 ```
 
 <a name="column_raw" href="Column#wiki-column_raw">#</a> column.<b>raw</b>(<i>row</i>, <i>newValue</i>)
