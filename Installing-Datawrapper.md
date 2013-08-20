@@ -13,20 +13,18 @@ Datawrapper needs two
 
 ### Basic setup
 
-
-Checkout the Datawrapper repository from Github.
-
-* Copy config.yaml.template to config.yaml. At least you need to change domain and chart_domain and the email addresses.
-* Make sure your domain points to /www/, not /.
-* If you decide to host charts yourself (as opposed to S3 hosting), you need to configure a subdomain on your hosting (e.g.charts.example.org). Let the subdomain point to/charts/static/. This is were the published chart files will be stored.
-
-* Create a new MySQL database for Datawrapper. Initialize tables using /lib/core/build/sql/schema.sql.
-* In path /lib/core/build/conf/ copy datawrapper-conf.php.master to datawrapper-conf.php, and insert your database config (dbname, user, password)
-* Make sure the following directories are writeable for the web server:
-  * /charts/static
-  * /charts/data
-  * /charts/images
-  * /vendor/htmlpurifier/standalone/HTMLPurifier/DefinitionCache/Serializer
+1. Clone the Datawrapper repository to your server or download and unpack the repository as ZIP file.
+2. Configure a new domain for your Datawrapper instance, for instance by adding a virtual host in your Apache config (e.g. http://datawrapper.local). The domain must point to the /www directory in the Datawrapper repository. Make sure to also add the new domain to your hosts file.
+3. Create the configuration file by copying config.yaml.template to config.yaml, edit the file, and change domain and chart_domain and the email addresses.
+4. Make sure the web server process has write access to the following directories:
+  - charts/static
+  - charts/data
+  - charts/data/tmp
+  - charts/images
+  - vendor/htmlpurifier/standalone/HTMLPurifier/DefinitionCache/Serializer
+5. Create a new MySQL database. Initialize the table schema using /lib/core/build/sql/schema.sql.
+6. Copy lib/core/build/conf/datawrapper-conf.php.master to lib/core/build/conf/datawrapper-conf.php and update your database settings (dbname, user, password) according to your server configuration.
+7. Open the Datawrapper domain in a web browser. You should now see  something like "You have successfully installed Datawrapper.".
 
 ### Configure datawrapper cronjobs
 
