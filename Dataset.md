@@ -20,7 +20,7 @@ Returns an array of all [columns](Column) in the dataset.
 
 <a name="dataset_column" href="Dataset#wiki-dataset_column">#</a> dataset.<b>column</b>(<i>indexOrName</i>)
 
-Returns the column with the specified *index*. If instead of a Number a string is given, the column with the specified name is returned instead.
+Returns the column with the specified *index*. If instead of a Number a string is given, the column with the specified name is returned instead. Will throw an exception if the given column name or index is not found in the dataset.
 
 <a name="dataset_numColumns" href="Dataset#wiki-dataset_numColumns">#</a> dataset.<b>numColumns</b>()
 
