@@ -18,7 +18,7 @@ datasource.dataset().done(function(dataset) {
 
 Returns an array of all [columns](Column) in the dataset.
 
-<a name="dataset_column" href="Dataset#wiki-dataset_column">#</a> dataset.<b>column</b>(<i>index_or_name</i>)
+<a name="dataset_column" href="Dataset#wiki-dataset_column">#</a> dataset.<b>column</b>(<i>indexOrName</i>)
 
 Returns the column with the specified *index*. If instead of a Number a string is given, the column with the specified name is returned instead.
 
@@ -30,6 +30,10 @@ Returns the number of columns.
 
 Returns the number of rows of the first column.
 
-<a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>eachColumn</b>(func)
+<a name="dataset_eachColumn" href="Dataset#wiki-dataset_eachColumn">#</a> dataset.<b>eachColumn</b>(<i>func</i>)
 
 Applies a function over all columns values. This invokes a loop over all columns and calls *func* with the arguments *column* and *index*.
+
+<a name="dataset_hasColumn" href="Dataset#wiki-dataset_hasColumn">#</a> dataset.<b>hasColumn</b>(<i>indexOrName</i>)
+
+Returns ``true`` if a column with the specified name or index exists. Otherwise returns ``false``.
