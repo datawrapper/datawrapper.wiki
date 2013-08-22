@@ -41,3 +41,12 @@ Returns ``true`` if a column with the specified name or index exists. Otherwise 
 <a name="dataset_toCSV" href="Dataset#wiki-dataset_toCSV">#</a> dataset.<b>toCSV</b>()
 
 Returns a valid CSV representation of the dataset (as string).
+
+<a name="dataset_filterColumns" href="Dataset#wiki-dataset_filterColumns">#</a> dataset.<b>filterColumns</b>(<i>ignore</i>)
+
+Removes all columns from the dataset whose names are present as keys in the *ignore* object.
+
+```
+// removes the column with the name "UK":
+dataset.filterColumns({ "UK": true });
+```
