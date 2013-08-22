@@ -40,4 +40,4 @@ Returns ``true`` if a column with the specified name or index exists. Otherwise 
 
 <a name="dataset_toCSV" href="Dataset#wiki-dataset_toCSV">#</a> dataset.<b>toCSV</b>()
 
-Returns a valid CSV (actually TSV) representation of the dataset (as string).
+Returns a valid CSV representation of the dataset (as string).
