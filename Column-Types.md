@@ -10,7 +10,7 @@ Usually the column type is instantiated by the [column](Column). You can use [co
 var type = column.type(true);
 ```
 
-### Common interface
+### Column type interface
 
 The following interface is implemented by all column types.
 
@@ -29,6 +29,16 @@ Returns the number of parsing errors since instantiation of the column type clas
 <a name="type_formatter" href="Column-Types#wiki-type_formatter">#</a> type.<b>formatter</b>()
 
 Returns a function that converts parsed values into human-readable formatted strings which are then displayed in charts.
+
+<a name="type_isValid" href="Column-Types#wiki-type_isValid">#</a> type.<b>isValid</b>(<i>str</i>)
+
+Returns true if the given *str*ing can be parsed by the column type.
+
+```javascript
+numberType.isValid("123"); // --> true
+numberType.isValid(":"); // --> true (interpreted as missing value)
+numberType.isValid("foo"); // --> false
+```
 
 ### Number columns
 
