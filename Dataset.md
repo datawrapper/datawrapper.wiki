@@ -37,3 +37,7 @@ Applies a function over all columns values. This invokes a loop over all columns
 <a name="dataset_hasColumn" href="Dataset#wiki-dataset_hasColumn">#</a> dataset.<b>hasColumn</b>(<i>indexOrName</i>)
 
 Returns ``true`` if a column with the specified name or index exists. Otherwise returns ``false``.
+
+<a name="dataset_toCSV" href="Dataset#wiki-dataset_toCSV">#</a> dataset.<b>toCSV</b>()
+
+Returns a valid CSV (actually TSV) representation of the dataset (as string).
