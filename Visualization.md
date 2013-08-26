@@ -34,7 +34,7 @@ var firstLabel = barChart.axes(true).labels.val(0);
 
 <a name="vis_chart" href="Visualization#wiki-vis_setChart">#</a> visualization.<b>setChart</b>(<i>chart</i>)
 
-Sets the chart for the visualization.
+Sets the chart for the visualization and automatically sets the theme assigned to the chart.
 
 <a name="vis_theme" href="Visualization#wiki-vis_setTheme">#</a> visualization.<b>theme</b>(<i>theme</i>)
 
