@@ -32,13 +32,13 @@ lineChart.axes();
 var firstLabel = barChart.axes(true).labels.val(0);
 ```
 
-<a name="vis_chart" href="Visualization#wiki-vis_setChart">#</a> visualization.<b>setChart</b>(<i>chart</i>)
+<a name="vis_chart" href="Visualization#wiki-vis_chart">#</a> visualization.<b>chart</b>(<i>chart</i>)
 
 Sets the chart for the visualization and automatically sets the theme assigned to the chart.
 
 <a name="vis_theme" href="Visualization#wiki-vis_setTheme">#</a> visualization.<b>theme</b>(<i>theme</i>)
 
-Sets the theme for the visualization. Some properties are automatically copied from camel-case to CSS property syntax for convenience. Note that you don't have to explicitly call *setTheme* if you already called *setChart*.
+Sets the theme for the visualization. Some properties are automatically copied from camel-case to CSS property syntax for convenience. Note that you don't have to explicitly call *theme* if you already called *setChart*.
 
 <a name="vis_get" href="Visualization#wiki-vis_get">#</a> visualization.<b>get</b>(<i>key</i>, <i>default</i>)
 
@@ -49,9 +49,9 @@ barChart.get('sort-values');  // true or false
 barChart.chart.get('metadata.visualize.sort-values');  // does the same as above
 ```
 
-<a name="vis_setSize" href="Visualization#wiki-vis_setSize">#</a> visualization.<b>setSize</b>(<i>width</i>, <i>height</i>)
+<a name="vis_size" href="Visualization#wiki-vis_size">#</a> visualization.<b>size</b>(<i>width</i>, <i>height</i>)
 
-This is used by the core to set the desired dimensions of the visualization, depending on the total window size and other HTML content such as title, description, footer, etc.
+This is used by the core to set the desired dimensions of the visualization, depending on the total window size and other HTML content such as title, description, footer, etc. If called with no arguments the function returns the previously set width and height as array.
 
 <a name="vis_checkBrowserCompatibility" href="Visualization#wiki-vis_checkBrowserCompatibility">#</a> visualization.<b>checkBrowserCompatibility</b>()
 
