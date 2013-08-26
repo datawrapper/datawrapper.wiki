@@ -43,7 +43,7 @@ chart.set('title', 'Foo');
 
 <a name="chart_load" href="Chart#wiki-chart_load">#</a> chart.<b>load</b>()
 
-Loads the chart data. Uses a [datasource](Datasource) to fetch some data, for instance from a CSV file, and convert it into a [dataset](Dataset). Returns a deferred.
+Loads the chart data. Uses a [datasource](Datasource) to fetch some data, for instance from a CSV file, and convert it into a [dataset](Dataset). Returns a deferred. Instead of loading the dataset via *load* you can also pass the dataset via [chart.dataset()](#chart_dataset).
 
 ```javascript
 chart.load().done(function() {
@@ -55,9 +55,14 @@ chart.load().done(function() {
 
 If the dataset has been loaded already, this will immediately call the *callback* function with the chart as first argument. Otherwise the callback will be kept and executed as soon the dataset has been loaded.
 
-<a name="chart_dataset" href="Chart#wiki-chart_dataset">#</a> chart.<b>dataset</b>()
+<a name="chart_dataset" href="Chart#wiki-chart_dataset">#</a> chart.<b>dataset</b>([<i>dataset</i>])
 
-Returns the loaded [dataset](Dataset).
+If called without any argument, this function returns the loaded [dataset](Dataset), including any changes stored in the chart metadata (such as data changes). If you provide the *dataset* argument the function sets it as new chart dataset and returns the chart instance.
+
+```js
+chart.dataset();  // returns the chart dataset
+chart.dataset(ds);  // sets ds as new dataset
+```
 
 <a name="chart_theme" href="Chart#wiki-chart_theme">#</a> chart.<b>theme</b>(<i>theme</i>)
 
