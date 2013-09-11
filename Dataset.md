@@ -50,3 +50,16 @@ Removes all columns from the dataset whose names are present as keys in the *ign
 // removes the column with the name "UK":
 dataset.filterColumns({ "UK": true });
 ```
+
+<a name="dataset_add" href="Dataset#wiki-dataset_add">#</a> dataset.<b>add</b>(<i>column</i>)
+
+Adds a new column to the dataset.
+
+```
+dataset.add(column);
+```
+
+<a name="dataset_reset" href="Dataset#wiki-dataset_reset">#</a> dataset.<b>reset</b>()
+
+Resets the dataset to its initial state. This revokes the effect of preceding calls to *add* or *filterColumns*.
+
