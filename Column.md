@@ -73,3 +73,7 @@ Returns the sum of all values in the column. Only works for column types that ar
 <a name="column_filterRows" href="Column#wiki-column_filterRows">#</a> column.<b>filterRows</b>(<i>indexes</i>)
 
 Temporarily removes all rows whose index is not within the array *indexes*. A copy of the original rows is stored for reference. If called without arguments, ``filterRows`` restores the original rows.
+
+<a name="column_indexOf" href="Column#wiki-column_indexOf">#</a> column.<b>indexOf</b>(<i>value</i>)
+
+Returns the index of the row with given *value* or -1 if the value was not found in the column.
