@@ -65,6 +65,8 @@ Quarter year | **YYYY-Q** | *2002Q1*, *2002/Q2*
  | **Q-YYYY** |  *Q3-2002*, *Q4/2004*
 Month | **YYYY-M** | *2013-1*, *2013/02*, *2013 3*
  | **M-YYYY** | *11-2004*, *12 2004*
+ISO week | **YYYY-W** | *2013-W37*, *2013W38*, *2013 w39*
+ISO weekday | **YYYY-W-d** | *2013-W37-3*, *2013W37 4*, *2013W375*
 Full date (ISO) | **YYYY-MM-DD** | *1999-11-29*, *1999/11/29*
 Full date (US) | **MM/DD/YYYY** | *11/29/1999*, *11-30-1999*
 Full date (EU) | **DD.MM.YYYY** | *29.11.1999*, *30-11-1999*
