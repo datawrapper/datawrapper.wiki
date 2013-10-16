@@ -29,21 +29,33 @@ chart.set('type', 'bar-chart');
 
 In order to synchronize the attributes you need to listen to change events and then update your data source accordingly. In Datawrapper we use [dw.backend.syncChart](Synchronizing charts with UI elements) for that.
 
-<a name="chart_changed" href="Chart#wiki-chart_changed">#</a> chart.<b>changed</b>(<i>callback</i>)
+<a name="chart_onChange" href="Chart#wiki-chart_onChange">#</a> chart.<b>onChange</b>(<i>callback</i>)
 
 Executes the *callback* function every time the chart attributes have been changed.
 
 ```javascript
-chart.change(function(chart, key, value) {
+chart.onChange(function(chart, key, value) {
    console.log('The value of '+key+' has been changed to '+value);
 });
 chart.set('title', 'Foo');
 // logs "The value of title has been changed to Foo"
 ```
 
-<a name="chart_load" href="Chart#wiki-chart_load">#</a> chart.<b>load</b>()
+<a name="chart_observe" href="Chart#wiki-chart_observe">#</a> chart.<b>observe</b>(<i>callback</i>)
 
-Loads the chart data. Uses a [datasource](Datasource) to fetch some data, for instance from a CSV file, and convert it into a [dataset](Dataset). Returns a deferred. Instead of loading the dataset via *load* you can also pass the dataset via [chart.dataset()](#chart_dataset).
+Executes the *callback* function every time the chart attributes have been changed. The difference to *onChange* is that the execution is throttled for 100ms so that several consecutive changes are grouped into one call.
+
+```javascript
+chart.observe(function(chart, changes) {
+   console.log(changes);
+});
+chart.set('title', 'Foo');
+chart.set('type', 'line-chart');
+// logs [{ key: "title", value: "Foo"}, { key: "type", value: "line-chart"}]
+```
+<a name="chart_load" href="Chart#wiki-chart_load">#</a> chart.<b>load</b>([csvData])
+
+Loads the chart data. Uses a [datasource](Datasource) to fetch some data, for instance from a CSV file, and convert it into a [dataset](Dataset). Returns a deferred. If you provide the *csvData* argument it will be used as csv data instead of loading it from file. Note that you can also pass the dataset directly via [chart.dataset()](#chart_dataset).
 
 ```javascript
 chart.load().done(function() {
@@ -54,6 +66,17 @@ chart.load().done(function() {
 <a name="chart_loaded" href="Chart#wiki-chart_loaded">#</a> chart.<b>loaded</b>(<i>callback</i>)
 
 If the dataset has been loaded already, this will immediately call the *callback* function with the chart as first argument. Otherwise the callback will be kept and executed as soon the dataset has been loaded.
+
+<a name="chart_reload" href="Chart#wiki-chart_reload">#</a> chart.<b>reload</b>()
+
+After a chart has been [loaded](#wiki-chart_load) once, it can be reloaded without having to download the data source again. Returns a deferred.
+
+```javascript
+chart.load().done(function() {
+   // chart has been loaded
+   chart.reload();
+});
+```
 
 <a name="chart_dataset" href="Chart#wiki-chart_dataset">#</a> chart.<b>dataset</b>([<i>dataset</i>])
 
