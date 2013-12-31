@@ -92,8 +92,7 @@ chart.dataset(ds);  // sets ds as new dataset
 Gets or sets the theme.
 
 ```javascript
-var defaultTheme = Datawrapper.Themes.Default;
-chart.theme(defaultTheme);
+chart.theme(dw.theme('default'));
 ```
 
 <a name="chart_vis" href="Chart#wiki-chart_vis">#</a> chart.<b>vis</b>(<i>visualization</i>)
