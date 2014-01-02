@@ -34,6 +34,10 @@ Returns the number of rows of the first column.
 
 Applies a function over all columns values. This invokes a loop over all columns and calls *func* with the arguments *column* and *index*.
 
+<a name="dataset_eachRow" href="Dataset#wiki-dataset_eachRow">#</a> dataset.<b>eachRow</b>(<i>func</i>)
+
+Applies the function once for all rows in the dataset. This invokes a loop over all rows and calls *func* with the argument *index*.
+
 <a name="dataset_hasColumn" href="Dataset#wiki-dataset_hasColumn">#</a> dataset.<b>hasColumn</b>(<i>indexOrName</i>)
 
 Returns ``true`` if a column with the specified name or index exists. Otherwise returns ``false``.
