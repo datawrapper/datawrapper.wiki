@@ -40,5 +40,3 @@ Datawrapper plugins might want to do maintenance tasks on a regular basis, such 
 * * * * *       php /path/to/datawrapper/scripts/hook.php cron_minutely
 ```
 
-### Configure background daemon
-* Run daemon for running background tasks
