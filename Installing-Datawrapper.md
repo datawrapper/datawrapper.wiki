@@ -27,19 +27,3 @@ Note that Datawrapper is designed to run on its own domain, so running it inside
 11. Run ``make`` once to build the JavaScript library.
 12. Open the Datawrapper domain in a web browser. You should now see  something like "You have successfully installed Datawrapper.".
 
-### Configure datawrapper cronjobs
-
-You won't need this step to run Datawrapper.
-
-Datawrapper plugins might want to do maintenance tasks on a regular basis, such as cleaning up files every day. To make them work properly you need to configure a set of cron jobs:
-
-```crontab
-# execute datawrapper cronjobs
-0 0 * * *       php /path/to/datawrapper/scripts/hook.php cron_daily
-55 * * * *      php /path/to/datawrapper/scripts/hook.php cron_hourly
-0,30 * * * *    php /path/to/datawrapper/scripts/hook.php cron_half_hourly
-0,15,30,45 * * * *  php /path/to/datawrapper/scripts/hook.php cron_quarter_hourly
-0,5,10,15,20,25,30,35,40,45,50,55 * * * * php /path/to/datawrapper/scripts/hook.php cron_five_minutely
-* * * * *       php /path/to/datawrapper/scripts/hook.php cron_minutely
-```
-
