@@ -10,10 +10,11 @@ With 1.5 we introduced a new plugin system that you can use to customize and ext
 Creating a plugin is very easy. Just add a new folder inside  the [plugins](https://github.com/datawrapper/datawrapper/tree/master/plugins) folder and create a new text file with the name **package.json**. The syntax exactly follows the [package.json syntax using in node.js](http://package.json.nodejitsu.com), with the only exception that anything listed under "dependencies" is referring to other Datawrapper plugins instead of npm modules.
 
 * */plugins/my-new-plugin/package.json*:  
+
   ```json
   {
-      "name": "my-new-plugin",
-      "version": "0.1"
+     "name": "my-new-plugin",
+     "version": "0.1"
   }
   ```
 
