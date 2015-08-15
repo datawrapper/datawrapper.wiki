@@ -24,6 +24,5 @@ Note that Datawrapper is designed to run on its own domain, so running it inside
 8. Create a new MySQL database. Initialize the table schema using /lib/core/build/sql/schema.sql.
 9. Copy lib/core/build/conf/datawrapper-conf.php.master to lib/core/build/conf/datawrapper-conf.php and update your database settings (dbname, user, password) according to your server configuration.
 10. Install the core plugins by running ``php scripts/plugin.php install "*"``.
-11. Run ``make`` once to build the JavaScript library.
-12. Open the Datawrapper domain in a web browser. You should now see  something like "You have successfully installed Datawrapper.".
+11. Open the Datawrapper domain in a web browser. You should now see  something like "You have successfully installed Datawrapper.".
 
