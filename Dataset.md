@@ -67,3 +67,7 @@ dataset.add(column);
 
 Resets the dataset to its initial state. This revokes the effect of preceding calls to *add* or *filterColumns*.
 
+<a name="dataset_list" href="Dataset#wiki-dataset_list">#</a> dataset.<b>list</b>()
+
+Returns the dataset as simple list of JavaScript objects.
+
