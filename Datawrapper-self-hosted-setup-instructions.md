@@ -1,7 +1,5 @@
 thanks to @greglinch for this!
 
-# Datawrapper self-hosted setup instructions
-
 Thanks to the following resources:
 
 * https://github.com/datawrapper/datawrapper/wiki/Installing-Datawrapper
