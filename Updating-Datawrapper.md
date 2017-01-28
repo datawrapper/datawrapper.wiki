@@ -1,1 +1,5 @@
-After updating Datawrapper you need to run the database migration queries found in `scripts/migrate/sql`.
+* Note the version you're updating from 
+* Update code base from repository
+* Check `scripts/migrate/sql` for database migration queries versions newer than your previous version, and run them in order
+* Run `npm install`
+* Run `grunt`
