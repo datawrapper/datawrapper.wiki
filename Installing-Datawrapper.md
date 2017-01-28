@@ -1,4 +1,5 @@
 This is how you can install Datawrapper on your own server.
+Please also see these [alternative setup instructions](wiki/Datawrapper-self-hosted-setup-instructions)
 
 ### Prerequisites
 * Apache (with mod_rewrite and .htaccess enabled)
