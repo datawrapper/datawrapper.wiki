@@ -5,6 +5,7 @@ Please feel free to update this Wiki!
 * [Installation Guide](wiki/Installing Datawrapper)
 * [Alternative setup instructions](wiki/Datawrapper-self-hosted-setup-instructions)
 
+#### API
 * [[JavaScript-API-Reference]]
 
 #### Extending Datawrapper
