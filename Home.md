@@ -1,3 +1,5 @@
+Please feel free to update this Wiki!
+
 * [[JavaScript-API-Reference]]
 
 #### Extending Datawrapper
