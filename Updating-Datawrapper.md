@@ -1,0 +1,1 @@
+After updating Datawrapper you need to run the database migration queries found in `scripts/migrate/sql`.
