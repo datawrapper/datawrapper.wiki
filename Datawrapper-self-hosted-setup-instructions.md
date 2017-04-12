@@ -276,10 +276,6 @@ Close MySQL console
 
     Control + C
 
-## Install plugins 
-
-    sudo php scripts/plugin.php install "*"
-
 ## Datawrapper database config
 
 Copy DataWrapper conf to new file
@@ -291,6 +287,10 @@ Open/edit the file and update your database settings (dbname, user, password) ac
     vim lib/core/build/conf/datawrapper-conf.php
 
 Save and close
+
+## Install plugins 
+
+    sudo php scripts/plugin.php install "*"
 
 ## Apache main config
 
