@@ -1,1 +1,1 @@
-For a complete overview of any option available in themes, see [dw.theme.js](https://github.com/datawrapper/datawrapper/blob/master/src-js/dw.theme.js). Every theme inherits the properties defined there.
+For a complete overview of any option available in themes, see [dw.theme.base.js](https://github.com/datawrapper/datawrapper/blob/master/dw.js/src/dw.theme.base.js). Every theme inherits the properties defined there.
