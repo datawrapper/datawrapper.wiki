@@ -85,6 +85,7 @@ If called without any argument, this function returns the loaded [dataset](Datas
 ```js
 chart.dataset();  // returns the chart dataset
 chart.dataset(ds);  // sets ds as new dataset
+chart.dataset(true);  // returns the chart dataset after re-applying changes, column sorting etc
 ```
 
 <a name="chart_theme" href="Chart#wiki-chart_theme">#</a> chart.<b>theme</b>(<i>theme</i>)
