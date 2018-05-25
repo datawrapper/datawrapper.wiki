@@ -1,6 +1,6 @@
 # Datawrapper JSON API
 
-This API is mainly used by the Datawrapper web front-end, and could be used to develop Datawrapper front-ends for other platforms (Desktop, Mobile).
+**Important note:** Our API is still in development and is suspect to change in the future. 
 
 ## Charts
 
@@ -47,6 +47,14 @@ Sample result:
     }}
 }}
 ```
+
+### GET /charts?filter=*key1:value1|key2:value2|...*
+
+Search charts based on various filter properties. 
+
+* **q** full-text search on charts
+* **vis** search by visualization type
+* **month** search by month (format YYYY-MM)
 
 ### PUT /charts/:id
 Update the chart info for a specific chart.
