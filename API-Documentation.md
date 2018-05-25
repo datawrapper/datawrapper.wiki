@@ -1,6 +1,12 @@
 # Datawrapper JSON API
 
-**Important note:** Our API is still in development and is suspect to change in the future. 
+***
+
+> **Important note:** Our API is still in development and might change in the future. In doubt, please [get in contact](support@datawrapper.de) and let us know what you're planning to use it for.
+
+
+***
+
 
 ## Charts
 
