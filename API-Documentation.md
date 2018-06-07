@@ -4,9 +4,20 @@
 
 > **Important note:** Our API is still in development and might change in the future. In doubt, please [get in contact](support@datawrapper.de) and let us know what you're planning to use it for.
 
-
 ***
 
+## Using the API
+
+_The feature is currently only activated for Team plans._
+
+### Authentication 
+To authenticate to our API you need to create an access token. Go to your [account settings](https://app.datawrapper.de/account) page and click "create a new personal access token". Enter a name for the token to make it easier to memorize it's purpose. 
+
+To use the token you need to send the `Authorization` header with each API request.
+
+```
+curl -H "Authorization: Bearer YOUR_TOKEN_HERE" https://api.datawrapper.de/account
+```
 
 ## Charts
 
