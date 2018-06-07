@@ -8,7 +8,7 @@
 
 ## Using the API
 
-_The feature is currently only activated for Team plans._
+_The feature is available for customers on the Team, Custom or Enterprise plans._
 
 ### Authentication 
 To authenticate to our API you need to create an access token. Go to your [account settings](https://app.datawrapper.de/account) page and click "create a new personal access token". Enter a name for the token to make it easier to memorize it's purpose. 
