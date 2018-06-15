@@ -1,4 +1,4 @@
-The flag icons come from [Panayiotis Lipiridis](https://github.com/lipis/flag-icon-css)
+The flag icons come from [Panayiotis Lipiridis](https://github.com/lipis/flag-icon-css) and [Jakob Flierl](https://github.com/koppi).
 
 Flag (4x3) | Flag (square) | Code | Country | Continent
 ----------|-------|-------|------|-----
