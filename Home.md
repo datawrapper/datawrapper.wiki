@@ -11,6 +11,6 @@ Please feel free to update this Wiki!
 
 #### Extending Datawrapper
 
-* [Introduction to our new plugin system](wiki/Extending-Datawrapper)
+* [Introduction to our plugin system](wiki/Extending-Datawrapper)
 * [Datawrapper hooks](wiki/DatawrapperHooks)
 
