@@ -1,5 +1,5 @@
 This is how you can install Datawrapper on your own server.
-Please also see these [alternative setup instructions](wiki/Datawrapper-self-hosted-setup-instructions)
+Please also see these [alternative setup instructions](Datawrapper-self-hosted-setup-instructions)
 
 ### Prerequisites
 * Apache or nginx
