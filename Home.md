@@ -1,6 +1,6 @@
 **Important:** Datawrapper Core is undergoing a slow rewrite while still running live on app.datawrapper.de. Our long term goal is to replace PHP with a Node backend. That means that some parts of the code base are already deprecated or no longer in use. 
 
-Also, unfortunately we don't have the resources to provide free support for anyone running their own Datawrapper, yet. Some/most of the information in this Wiki may be outdated.
+Also, unfortunately we don't have the resources to provide free support for anyone running their own Datawrapper. Some/most of the information in this Wiki may be outdated.
 
 #### Installing Datawrapper Core
 
