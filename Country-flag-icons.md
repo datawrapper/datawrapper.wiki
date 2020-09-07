@@ -117,6 +117,7 @@ Flag (4x3) | Flag (square) | Code | Country | Continent
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/kz.svg" alt="kz" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/kz.svg" alt="kz" height="30"/> | `:kz:` | Kazakhstan | Asia
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/ke.svg" alt="ke" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/ke.svg" alt="ke" height="30"/> | `:ke:` | Kenya | Africa
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/ki.svg" alt="ki" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/ki.svg" alt="ki" height="30"/> | `:ki:` | Kiribati | Oceania
+<img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/xk.svg" alt="xk" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/xk.svg" alt="xk" height="30"/> | `:xk:` | Kosovo | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/kw.svg" alt="kw" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/kw.svg" alt="kw" height="30"/> | `:kw:` | Kuwait | Asia
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/kg.svg" alt="kg" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/kg.svg" alt="kg" height="30"/> | `:kg:` | Kyrgyzstan | Asia
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/la.svg" alt="la" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/la.svg" alt="la" height="30"/> | `:la:` | Laos | Asia
