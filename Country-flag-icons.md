@@ -2,6 +2,7 @@ The flag icons come from [Panayiotis Lipiridis](https://github.com/lipis/flag-ic
 
 Flag (4x3) | Flag (square) | Code | Country | Continent
 ----------|-------|-------|------|-----
+<img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/eu.svg" alt="eu" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/eu.svg" alt="af" height="30"/> | `:eu:` |  | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/af.svg" alt="af" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/af.svg" alt="af" height="30"/> | `:af:` | Afghanistan | Asia
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/ax.svg" alt="ax" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/ax.svg" alt="ax" height="30"/> | `:ax:` | Aland Islands | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/al.svg" alt="al" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/al.svg" alt="al" height="30"/> | `:al:` | Albania | Europe
