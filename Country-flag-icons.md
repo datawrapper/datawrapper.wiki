@@ -1,8 +1,7 @@
 The flag icons come from [Panayiotis Lipiridis](https://github.com/lipis/flag-icon-css) and [Jakob Flierl](https://github.com/koppi).
 
-Flag (4x3) | Flag (square) | Code | Country | Continent
+Flag (4x3) | Flag (square) | Code | Entity | Continent
 ----------|-------|-------|------|-----
-<img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/eu.svg" alt="eu" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/eu.svg" alt="af" height="30"/> | `:eu:` |  | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/af.svg" alt="af" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/af.svg" alt="af" height="30"/> | `:af:` | Afghanistan | Asia
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/ax.svg" alt="ax" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/ax.svg" alt="ax" height="30"/> | `:ax:` | Aland Islands | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/al.svg" alt="al" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/al.svg" alt="al" height="30"/> | `:al:` | Albania | Europe
@@ -71,6 +70,7 @@ Flag (4x3) | Flag (square) | Code | Country | Continent
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/er.svg" alt="er" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/er.svg" alt="er" height="30"/> | `:er:` | Eritrea | Africa
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/ee.svg" alt="ee" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/ee.svg" alt="ee" height="30"/> | `:ee:` | Estonia | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/et.svg" alt="et" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/et.svg" alt="et" height="30"/> | `:et:` | Ethiopia | Africa
+<img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/eu.svg" alt="eu" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/eu.svg" alt="af" height="30"/> | `:eu:` | European Union | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/fk.svg" alt="fk" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/fk.svg" alt="fk" height="30"/> | `:fk:` | Falkland Islands | South America
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/fo.svg" alt="fo" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/fo.svg" alt="fo" height="30"/> | `:fo:` | Faroe Islands | Europe
 <img src="https://static.dwcdn.net/css/flag-icons/flags/4x3/fm.svg" alt="fm" height="30"/> | <img src="https://static.dwcdn.net/css/flag-icons/flags/1x1/fm.svg" alt="fm" height="30"/> | `:fm:` | Federated States of Micronesia | Oceania
